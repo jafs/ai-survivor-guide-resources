@@ -1,0 +1,30 @@
+{"pregunta": "¿Cuál es la capital de Francia?", "vale": "par[ií]s"}
+{"pregunta": "¿Cuál es la capital de Italia?", "vale": "roma"}
+{"pregunta": "¿Cuál es la capital de Portugal?", "vale": "lisboa"}
+{"pregunta": "¿Cuál es la capital de Alemania?", "vale": "berl[ií]n"}
+{"pregunta": "¿Cuánto es 2 más 3?", "vale": "\\b5\\b|cinco"}
+{"pregunta": "¿Cuánto es 10 menos 4?", "vale": "\\b6\\b|seis"}
+{"pregunta": "¿Cuánto es 7 por 6?", "vale": "\\b42\\b|cuarenta y dos"}
+{"pregunta": "¿Cuántos días tiene una semana?", "vale": "\\b7\\b|siete"}
+{"pregunta": "¿Cuántos meses tiene un año?", "vale": "\\b12\\b|doce"}
+{"pregunta": "¿Qué día va después del lunes?", "vale": "martes"}
+{"pregunta": "¿Qué mes va después de marzo?", "vale": "abril"}
+{"pregunta": "¿Cómo se dice «gato» en inglés?", "vale": "\\bcat\\b"}
+{"pregunta": "¿Cómo se dice «agua» en inglés?", "vale": "\\bwater\\b"}
+{"pregunta": "¿Cómo se dice «casa» en inglés?", "vale": "\\bhouse\\b|\\bhome\\b"}
+{"pregunta": "¿Qué significa «dog» en español?", "vale": "perro"}
+{"pregunta": "¿Qué significa «bread» en español?", "vale": "\\bpan\\b"}
+{"pregunta": "¿En qué continente está España?", "vale": "europa"}
+{"pregunta": "¿En qué continente está Egipto?", "vale": "[áa]frica"}
+{"pregunta": "¿Cuál es el planeta más grande del sistema solar?", "vale": "j[úu]piter"}
+{"pregunta": "¿Qué animal ladra?", "vale": "perro"}
+{"pregunta": "¿De qué color es la nieve?", "vale": "blanc"}
+{"pregunta": "¿Cuál es lo contrario de «frío»?", "vale": "calor|caliente|c[áa]lido"}
+{"pregunta": "¿Cuál es lo contrario de «alto»?", "vale": "\\bbaj[oa]\\b"}
+{"pregunta": "¿Cuántas patas tiene una araña?", "vale": "\\b8\\b|ocho"}
+{"pregunta": "¿A cuántos grados hierve el agua al nivel del mar?", "vale": "\\b100\\b|cien"}
+{"pregunta": "¿Quién escribió «Don Quijote de la Mancha»?", "vale": "cervantes"}
+{"pregunta": "¿Cuál es el símbolo químico del oxígeno?", "vale": "(?-i:\\bO2?\\b)"}
+{"pregunta": "¿En qué país está la Torre Eiffel?", "vale": "francia"}
+{"pregunta": "¿Cuántos minutos tiene una hora?", "vale": "\\b60\\b|sesenta"}
+{"pregunta": "¿Qué océano hay entre España y América?", "vale": "atl[áa]ntico"}

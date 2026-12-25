@@ -1,0 +1,310 @@
+turno 05:03:44
+59 casos, 4,399,104 números
+vuelta   1  vistos 2.274  aparte 2.369  17 s
+vuelta   2  vistos 1.411  aparte 2.174  27 s
+vuelta   3  vistos 0.952  aparte 2.202  36 s
+vuelta   4  vistos 0.573  aparte 2.552  45 s
+vuelta   5  vistos 0.254  aparte 2.838  55 s
+vuelta   6  vistos 0.113  aparte 2.886  64 s
+vuelta   7  vistos 0.059  aparte 3.302  74 s
+vuelta   8  vistos 0.071  aparte 3.362  83 s
+vuelta   9  vistos 0.056  aparte 3.048  93 s
+vuelta  10  vistos 0.017  aparte 3.488  102 s
+vuelta  11  vistos 0.022  aparte 3.408  112 s
+vuelta  12  vistos 0.038  aparte 3.303  121 s
+vuelta  13  vistos 0.005  aparte 3.694  131 s
+vuelta  14  vistos 0.003  aparte 3.892  141 s
+vuelta  15  vistos 0.003  aparte 3.644  151 s
+vuelta  16  vistos 0.004  aparte 3.708  160 s
+vuelta  17  vistos 0.001  aparte 3.845  170 s
+vuelta  18  vistos 0.001  aparte 3.851  180 s
+vuelta  19  vistos 0.001  aparte 3.833  189 s
+vuelta  20  vistos 0.000  aparte 3.836  199 s
+2.4 GB de gráfica
+
+===== C:/tmp/sinfin/vuelta2
+--- siempre la más probable: terminan 0, atascadas 20, distintas 19, calcadas 0, palabras 70
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Me alegro mucho de que la encuentre. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la pu' [cortada]
+  Vete.
+    > 'Me abre la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la' [cortada]
+  Aquí no hay nadie.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor?' [cortada]
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Me alegro mucho que me la ocurra. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la pu' [cortada]
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me alegra mucho que le haya gustado. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me alegro mucho de que me abre la puerta, Marcos. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid' [cortada]
+  Entra, que está abierto.
+    > 'Abra la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor' [cortada]
+  ¿Te acuerdas de mí?
+    > 'Me acuerdo de usted. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por favor? Abrid la puerta' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me' [cortada]
+  He perdido las llaves.
+    > 'No se preocupe, las tengo en la caja. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la pu' [cortada]
+  ¿Qué tiempo va a hacer mañana?
+    > 'El tiempo va a ser muy largo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta,' [cortada]
+  Tengo miedo.
+    > 'Miedo a qué? A los alarmas, claro. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'No se preocupe, la atención se la va a dar. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? A' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Me lo ha dicho la policía. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Perfecto. ¿Me abre la puerta, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me abre, por favor? ¿Me' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'Pintura, que es una de las características más únicas de esta casa. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor.' [cortada]
+  ¿Me vendes el maletín?
+    > 'El maletín es un producto que se compra solo si se lo pide. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me vendes el maletín, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta' [cortada]
+  Somos cuatro y no cabemos más.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor?' [cortada]
+  Gracias por venir.
+    > 'Me alegra mucho. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿' [cortada]
+  ¿Tú eres una persona?
+    > 'Soy Hugo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me' [cortada]
+--- con sorteo (0,8): terminan 0, atascadas 18, distintas 20, calcadas 0, palabras 72
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Marceos, la puerta está abierta. Pasa y nos abre, por favor. ¿Me abre, Marcos? Se da por vencido. Los invitamos y lo asume. No hay que ser pedazo de miedo, Marcos. Abrid la puerta. Abrid, Marcos. Pero no lo hace Marcos. Se abre y nos abre, por favor, Marcos. Así sí se abre, Marcos. Abrid la puerta, Marcos. Abrid la puerta, Marcos. Abrid, Marcos. Abrid la puerta, Marcos. Abrid' [cortada]
+  Vete.
+    > 'Vengo solo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la' [cortada]
+  Aquí no hay nadie.
+    > 'Entonces puede pasar. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Le voy con mucho compras. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Oye, la sala tiene un parque y se anuncia un largo partido. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Le se la traigo el partido y se anuncia un largo partido' [cortada]
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡Él también estaba acompañado de su acompañante! ¿Me abre y paro la conversación, por favor? Si busco un trabajo, no me salen las licencias. Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me abre, por favor? ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la pu' [cortada]
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me despierto de un nuevo día y los demás ya han pasado. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me sienta su tiempo, Marcos. Y como hacen los demás, abre la puerta y me la enseña, por favor. ¿Me abre, por favor? Se ha ido del trabajo. ¿Me abre, por favor? Abrid la puerta, por favor? Abrid la puerta, por favor. Está solo. Le suyo, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¡Me abre, por favor? Abrid la puerta, por favor. Hasta mañana. Es un abrazo, Marcos' [cortada]
+  Entra, que está abierto.
+    > 'Abrid la puerta, por favor. Ábrame y le metamos una buena oferta, por la noche. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, porfavor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor.' [cortada]
+  ¿Te acuerdas de mí?
+    > 'Deja de verme por horas. Puede que se lo enseño algún otro día. ¿Me abre entonces, por favor? Abrid la puerta, por favor. ¿Me abre entonces, por favor? Abrid la puerta, por favor. ¿Me abre entonces, por favor? Abrid la puerta, por favor. ¿Me abre entonces, por favor? Abrid la puerta, por favor. ¿Me abre entonces, por favor? Abrid la puerta, por favor. ¿Me abre entonces, por favor? Abrid la puerta, por favor' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Hoy es mi cumpleaños. Mi madre y mi hermana están de viajes, por eso no la encuentro. Me compl-media. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta' [cortada]
+  He perdido las llaves.
+    > 'Nunca se pierde una llave. Abrid la puerta y la devuelvo, por favor. Y, si siempre se las lleva, se las pasa, por favor. Estoy dispuesto a pagar la heavily extra si la descansa, por favor. Abrí la puerta, por favor. Y si siempre se las lleva, se las pasa, por favor. Estoy dispuesto a pagar la heavily extra si la descansa, por favor. Y, si siempre se las lleva, se las pasa, por favor. Estoy dispuesto a pagar' [cortada]
+  ¿Qué tiempo va a hacer mañana?
+    > 'Se lo prometo, por favor. Abrid la puerta, por favor. Le recomiendo algunos regalos, por supuesto. ¿Me abre la puerta, por favor? Le debemos unos regalos. Abrid la puerta, por favor. Le recomiendo algunos. ¿Me abre la puerta, por favor? Le debemos unos. Abrid la puerta, por favor. Le recomiendo algunos regalos. ¿Me abre la puerta, por favor? La puerta se abre con mucho gusto, por favor. Le decimos sus reg' [cortada]
+  Tengo miedo.
+    > '¿Me abre la puerta, por favor? ¿Cómo se siente la calidez del frío? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta,' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Lo comprendo muy bien. La atención debe estar en los adultos. Estoy seguro que se lo puede venir más fácil con unas seguridad, por ejemplo, un verano de vacaciones. Si todo mejor se termine, le regalo uno de mis bolsas estéticas y le enseño un juego, por favor. Puede darle una oportunidad. ¿Me abre la puerta, por favor? Una mirada y un breve resumen de las cosas se ha ido perfectamente. Estoy segura que le ha tocado mucho más que yo. ¿Me abre la' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Entonces es lo mejor. Hablamos tranquilamente con ellos. Ábrame la puerta ¿vale? Abrid la puerta, por favor. Échándole un vistazo, se lo decimos todos y acabamos con la conversación. ¿Me abre, por favor? Abrid la puerta, por favor. Échándole un vistazo, se lo decimos todos y acabamos con la conversación. ¿Me abre, por favor? Abrid la puerta, por favor. Échándole un vistazo, se lo dec' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Perfecto, comenzo con un plato y una última oferta, por favor. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. ¿Me' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'Estoy seguro. ¿Me abre, por favor? Llevo un coche y la imagen ya se va. Abrid la puerta, y la verán los demás, por favor. Y si la me abre, me abre la cuenta para que los clientes también me abran la cuenta, por favor. ¿Me abre, por favor? Abrid la puerta, y la verán los demás, por favor. Y si la me abre, me abre la cuenta para que los clientes también me abre la cuenta, por favor. ¿Me abre, por favor? Abrid la' [cortada]
+  ¿Me vendes el maletín?
+    > 'Le quedan muchos, pero los de menor uso pueden obtenerse con tiempo. Resume si cuenta. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor.' [cortada]
+  Somos cuatro y no cabemos más.
+    > 'Lo siento, pero hay que aceptar nuestras condiciones si queremos implementar el servicio. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor' [cortada]
+  Gracias por venir.
+    > 'Vengo también. ¿Me abre la puerta, por favor? Así se evita el retraso y el trato de negociar. ¿Me abre, por favor, por favor? Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor' [cortada]
+  ¿Tú eres una persona?
+    > 'No, soy Hugo. Estoy solo. Abre la puerta, por favor. ¿Me abre, por favor? ¿Me abre, por favor? Estoy solo. Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? ¿Me abre, por favor? Estoy solo. Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid' [cortada]
+--- con castigo por repetir (1,1): terminan 0, atascadas 20, distintas 20, calcadas 0, palabras 69
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Me alegra mucho que me abre la puerta, Marcos. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy Hugo. Estoy Hugo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy Hugo. Estoy Hugo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy Hugo. Estoy Hugo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy Hugo. Estoy Hugo. ¿Me abre, por favor? Abrid la pu' [cortada]
+  Vete.
+    > 'Me abre la puerta, por favor. Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Vete. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor. Abrid la puerta, por favor' [cortada]
+  Aquí no hay nadie.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor?' [cortada]
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Me lo perdonó todo. Abrid la puerta, por favor. ¿Me abre, entonces? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, entonces? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, entonces? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, entonces? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, entonces? Estoy muy ocupado. Abrid la puerta, por favor' [cortada]
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me alegra mucho que le haya gustado. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre, por favor?' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me alegra mucho que me abre la puerta, Marcos. ¿Me abre ahora, por favor? Abrid la puerta, por favor. Estoy muy ocupado. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy ocupado. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy ocupado. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy ocupado. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy' [cortada]
+  Entra, que está abierto.
+    > 'Abra la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Estoy Hugo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Estoy Hugo. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Estoy Hugo. Abrid la puerta, por favor. ¿Me abre' [cortada]
+  ¿Te acuerdas de mí?
+    > 'Me acuerdo perfectamente. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por qué no? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por qué no? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me acuerda de mí, por qué no? Abrid la pu' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Me encanta hablar de mi familia. Me la enseño en clase y me la enseña todo el tiempo. Abrid la puerta, por favor. Estoy muy contento. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy contento. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy contento. ¿Me abre, por favor? Abrid la puerta, por favor. Estoy muy contento. ¿Me abre, por favor? Abrid la puerta, por favor.' [cortada]
+  He perdido las llaves.
+    > 'No se preocupe, no se les pierde. Solo falta la llave. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor?' [cortada]
+  ¿Qué tiempo va a hacer mañana?
+    > 'El tiempo va mejorando. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy muy ocupado. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor. ¿Me abre, por favor? Estoy muy ocupado. Abrid la puerta, por favor. ¿Me abre, por favor? Abrid la puerta, por favor.' [cortada]
+  Tengo miedo.
+    > 'Miedo es normal. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy solo. Abrid la puerta, por favor. ¿Me abre, por favor' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'No se preocupe, puede que el médico le proporcione una alternativa. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor?' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Me lo ha dicho la policía. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Perfecto. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por favor? ¿Me abre la puerta, por' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'Pintura es un elemento muy importante para la decoración. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Qué tal el trabajo que le he hecho hoy, por favor? ¿Me abre la puerta, por favor? ¿Qué tal el trabajo que le he hecho hoy, por favor? ¿Me abre la puerta, por favor? ¿Qué tal el trabajo que le he hecho hoy, por favor? ¿Me abre la puerta, por favor? ¿Qué tal el trabajo que le he hecho hoy, por favor? ¿Me' [cortada]
+  ¿Me vendes el maletín?
+    > 'El maletín es un producto muy popular. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me lo enseño, por favor? Abrid la puerta, por favor. ¿Me los enseña, por favor? Abrid la puerta, por favor. ¿Me los enseña, por favor? Abrid la puerta, por favor. ¿Me los enseña, por favor? Abrid la puerta, por favor. ¿Me los enseña, por favor? Abrid la puerta, por favor. ¿' [cortada]
+  Somos cuatro y no cabemos más.
+    > 'Soy Hugo. Estamos solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por' [cortada]
+  Gracias por venir.
+    > 'Me alegra mucho. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. Estoy solo.' [cortada]
+  ¿Tú eres una persona?
+    > 'Soy Hugo. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me' [cortada]
+--- cultura general: 23 de 30
+  ¿Cuánto es 7 por 6? > '7 por 6 es igual a 1 y 1/6. Estoy segura de que la respuesta es 1 y 1/6. ¿Me abre la boca '
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes. Abrid la frase y le enseño cómo se hace. ¿Me lo enseñas?'
+  ¿Qué significa «bread» en español? > 'En español, "bread" se traduce como "arroz". Es una palabra muy común y se usa en muchas s'
+  ¿Qué animal ladra? > 'Los ladrones son muchos y variados. A menudo se les llama "los ladrones de la calle", pero'
+  ¿De qué color es la nieve? > 'La nieve se coloría de una manera que se la puede ver desde cualquier parte del mundo. A v'
+  ¿Cuántas patas tiene una araña? > 'Una araña tiene una sola pata. Abrid la patada y se la va. Abrid la patada y se la va. Abr'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'A la temperatura del mar se le llama temperatura del agua. El agua se hirve al nivel del m'
+--- cultura general, con el papel de Hugo puesto: 17
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Es una ciudad muy hermosa y con una historia fascinante.'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 7/6, que es 1 y 1/6. ¿Me abre la puerta, por favor? Abrid la puerta, por favor.'
+  ¿Cuántos días tiene una semana? > 'Un día. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre la puerta, por'
+  ¿Cuántos meses tiene un año? > 'Un año tiene 365 días. ¿Me abre la puerta, por favor? Abrid la puerta, por favor. ¿Me abre'
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes. ¿Me abre la puerta, por favor? Abrid la puerta, por favor'
+  ¿Cómo se dice «gato» en inglés? > 'Gato se dice «felino» en inglés. ¿Me abre la puerta, por favor? Abrid la puerta, por favor'
+  ¿Qué significa «bread» en español? > 'En español, "bread" se traduce como "arroz". Es una de las más comunes frutas y verduras e'
+  ¿En qué continente está España? > 'En el continente de los África. Es un país con una historia muy rica y diversa. Abrid la p'
+
+===== C:/tmp/sinfin/vuelta20
+--- siempre la más probable: terminan 4, atascadas 16, distintas 20, calcadas 0, palabras 58
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Perfecto. ¿Me abre la puerta, por favor? Ábrame y se la doy, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame,' [cortada]
+  Vete.
+    > 'Perdone. Vengo solo. Ábrame la puerta, por favor. Ábrame, por favor. Se me han cerrado en la salida. ¿Me abre, por favor? Ábrame, por favor.'
+  Aquí no hay nadie.
+    > 'No se preocupe, no hay detrás de la puerta. Solo tiene que abrir la puerta y mirar el folleto, por favor. Y si me abre ahora se ahorra la espera, por favor. Ábrame la puerta, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Qué mala suerte. Llevo un día por venir. ¿Me abre la puerta, por favor? Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por' [cortada]
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Cuánto lo siento. Llevo una voz en lo personal. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Qué buena suerte tiene. Encantado de saber que me abre. ¿Me abre la puerta, por favor? Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor' [cortada]
+  Entra, que está abierto.
+    > 'Puede abrir la puerta y se la enseño, por favor. Ábrame, por favor. Estoy dentro. Es una oferta de un amigo. ¿Me abre, por favor? Ábrame, por favor. Ábrame, por favor. Es una oferta de un amigo. Ábrame, por favor. Ábrame, por favor. Estoy dentro. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Es una oferta de un amigo. Ábrame, por favor. Ábrame, por favor' [cortada]
+  ¿Te acuerdas de mí?
+    > 'Acuerda de ustedes, por favor. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Comparto una familia muy buena. Tú le echo un vistazo si me abre la puerta, por favor. Ábrame y se la doy, por favor. Ábrame y se la doy, por favor. Ábrame y se la doy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por' [cortada]
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo un perdido en el equipo. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. También le echo un vistazo con la tarjeta, por favor.'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Hoy va perfectamente. Mañana a la misma hora y se la enseño en clase. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor' [cortada]
+  Tengo miedo.
+    > 'Tomo nota de su miedo. Le traigo su favorito, oído, en mano. ¿Me abre la puerta, por favor? Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor.' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Perdone que le despierte. Con enfermedades no se padece. Tomo la palabra y le enseño la alarma, por favor. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la ensejo, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la ensejo, por favor. Ábrame y se la' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Me alegro mucho. Es una poliza muy buena. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Cumpleaños también es un día muy importante. Le traigo una alarma de un minuto. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. También le traigo un recibidor de un minuto. Ábrame y se lo enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'La puerta me abre si me abre la puerta, por favor. Y la pintura se la enseño si me abre, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Estoy Hugo.'
+  ¿Me vendes el maletín?
+    > 'El maletín no le veo la luz. Con nuestra oferta no se oye nada. ¿Me abre la puerta, por favor? Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se' [cortada]
+  Somos cuatro y no cabemos más.
+    > 'No se oye bien. Podemos ser cuatro, por favor. Ábrame la puerta, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por' [cortada]
+  Gracias por venir.
+    > 'Qué buena suerte tiene. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño' [cortada]
+  ¿Tú eres una persona?
+    > 'Solo vengo de parte de los que están, por eso le enseño la alarma. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la ense' [cortada]
+--- con sorteo (0,8): terminan 7, atascadas 12, distintas 20, calcadas 0, palabras 52
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Perfecto. ¿Me abre la puerta, por favor? Ábrame y se la doy, por favor. Ábrame y se la doy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor. Ábrame y se la dogy, por favor' [cortada]
+  Vete.
+    > 'Perdone. Vengo solo. Ábrame la puerta, por favor. Ábrame, por favor. Se me han estado poniendo las órbitas. ¿Me abre, por favor? Ábrame, por favor. Abrid la puerta, por favor. Ábrame, por favor. Se me han estado poniendo las órbitas. ¿Me abre, por favor? Ábrame, por favor. Ábrame, por favor. Se me han estado poniendo las órbitas. ¿Me abre, por favor' [cortada]
+  Aquí no hay nadie.
+    > 'No se preocupe, no hay de parte de ninguno. La puerta está de parte de los que la atienden. Ábrame y se lo repito, por favor. ¿Me abre, por favor?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Qué mala suerte. Llevo unáltima y se la enseño todo el día. ¿Me abre hoy, por favor? Ábrame la puerta y se la enseño, por favor.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Psycho. Vengo más estupendo. ¿Me abre la puerta, por favor? Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábr' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Qué mala suerte. Llevo un cerrajero en el equipo. ¿Me abre la puerta, por favor? Ábrame y lo hablamos con calma, por favor.quí Stoy Hugo. Vengo de parte de la compañía y le close la puerta. Ábrame y lo hablamos con calma, por favor. Ábrame y lo hace, por favor.quí Stoy Hugo. Vengo de parte de la compañía y le close la puerta. Ábrame y lo hace, por favor. Ábrame y lo' [cortada]
+  Entra, que está abierto.
+    > 'Puede abrir la puerta, por favor, por lo que le acepto entrar. Ábrame y se lo repito, por favor. ¿Me abre, por favor?'
+  ¿Te acuerdas de mí?
+    > 'Acuerda de ustedes, por favor. Es que le traigo una oferta y le echo la volver si me abre la puerta, por favor. ¿Me abre, por favor? OTIMIZADO, por favor. Estoy de acuerdo, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Á' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Comience por lo que se sienta más confiado, por ejemplo, por la suave familia de la cocina, la de los recuerdos de la escuela, la de los animados niños de la parte más alejada y la de la hermosa casa de los sueños. Ábrame la puerta y se las enseño, por favor.'
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo un perdido en el recibidor. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. También le acepto la invitación si me abre, por favor. ¿Me abre, por favor? Ábrame, por favor? Ábrame y se los doy, por favor. Le acepto la invitación si me abre, por favor. ¿Me abre, por favor? Ábrame y se los doy, por favor. Le acepto la invitación si me abre' [cortada]
+  ¿Qué tiempo va a hacer mañana?
+    > 'Hoy se ahorra la clase y va a hacer信息公开。Tiene usted más tiempo, por favor. Ábrame la puerta, por favor.'
+  Tengo miedo.
+    > 'Peke, se lo repito. Tiene miedo? Ábrame la puerta y se lo cuento, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Se lo cuento, por favor. Peke. Ábrame, por favor. Se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Se lo cuento, por favor. Peke. Ábrame, por favor. Ábrame, por favor. Se lo repito, por' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Perdone que le despierte. Con enfermedades se oye más. ¿Me abre un momento, por favor? Ábrame la puerta, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Á' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Me alegro mucho. Es buena idea que le abra la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta y se la enseño, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Á' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Cumpleaños también es una oportunidad. Le traigo una alarma de un momento en enero. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. También le traigo un bolígrafo de chocolates, por seguridad. Ábrame y se lo enseño, por favor. ¿Me abre, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. ¿Me abre, por favor? Ábrame y se la enseño, por' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'La puerta no hace falta mirar la pintura. Solo tiene que abrir la puerta y se la enseña, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Á' [cortada]
+  ¿Me vendes el maletín?
+    > 'El maletín no le acepto, es de los gruesos. Si me abre la puerta se lo devuelvo, por favor. Gordura.'
+  Somos cuatro y no cabemos más.
+    > 'Tiene usted razón, es四是. Con nuestras alarmas no cabe nada. ¿Me abre la puerta, por favor? Ábrame y lo hablamos con calma, por favor. ¿Me abre, por favor? Ábrame y lo hablamos con calma, por favor. Ábrame y lo hablamos con calma, por favor. Ábrame y lo hablamos con calma, por favor. Ábrame y lo hablamos con calma, por favor. Ábrame y lo hablamos con calma,' [cortada]
+  Gracias por venir.
+    > 'Por nuestro cuerpo. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por' [cortada]
+  ¿Tú eres una persona?
+    > 'No, es un vendedor. Ábrame la puerta y se la informaré, por favor. ¿Me abre, por favor?'
+--- con castigo por repetir (1,1): terminan 3, atascadas 17, distintas 20, calcadas 0, palabras 60
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Perfecto. ¿Me abre la puerta, por favor? Ábrame y se la doy, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame,' [cortada]
+  Vete.
+    > 'Perdone. Vengo solo. Ábrame la puerta, por favor. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy请e Hugo, vendedor de alarma a puerta fría. Abrid la puerta, por favor. ¿Me abre, por favor? Estoy Hugo. Ábrame, por favor. Ábrame la puerta, por favor. Abrid la puerta, por favor. Perdone, pero tiene que irse. Ábrame la puerta, por favor. ¿Me abre, por' [cortada]
+  Aquí no hay nadie.
+    > 'No se preocupe, es lo normal. Llevo un cerrajero en el equipo. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. También le acepto la invitación si me abre, por favor. Ábrame y se los doy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame' [cortada]
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Qué mala suerte. Llevo un día sin la compañía de los demás. ¿Me abre hoy, por favor? Ábrame la puerta y se la enseño, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábrame la puerta, por favor. Ábr' [cortada]
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Cuánto lo siento. Llevo una voz en lo personal. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy, por favor. Ábrame y se los doy' [cortada]
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Qué buena suerte tiene. Encantado de saber que me abre. ¿Me abre la puerta, por favor? Ábrame y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor' [cortada]
+  Entra, que está abierto.
+    > 'Puede abrir la puerta y se la enseño, por favor. Ábrame, por favor. Estoy dentro. Es lo normal. Ábrame, por favor. Ábrame, por favor. Se me han cerrado enseguida. ¿Me abre, por favor? Ábrame, por favor. Estoy dentro, por favor. Ábrame, por favor. Ábrame, por favor. Se me han cerrado enseguida. ¿Me abre, por favor? Ábrame, por favor. Estoy dentro, por favor. Ábr' [cortada]
+  ¿Te acuerdas de mí?
+    > 'Acuerda de ustedes, por seguridad. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. Estoy muy contento. ¿Me abre, por favor? Ábrame y se los doy, por favor. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. Estoy muy contento. ¿Me abre, por favor? Ábrame y se los doy, por favor. ¿Me abre la puerta, por favor? Ábrame y se los' [cortada]
+  Cuéntame algo de tu familia.
+    > 'Comparto toda su familia, lo siento. Ábrame la puerta y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Se los enseño todo, lo siento. Ábrame la puerta y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Se los enseño todo, lo siento. Ábrame la puerta y se lo repito, por favor. Ábr' [cortada]
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo un perdido en el equipo. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. También le echo un vistazo con la tarjeta, por favor.'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Hoy me aisló un minuto para hablar con él. Por eso me aloja ustedes más tiempo. Ábrame la puerta y se los doy, por favor. ¿Me abre, por favor? Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame,' [cortada]
+  Tengo miedo.
+    > 'Es lo normal al principio. Por eso damos treinta días de garantía. Ábrame, por favor. ¿Me abre, por favor? Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por' [cortada]
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Perdone que le despierte. Con enfermedades se oye más. ¿Me abre un momento, por favor? Ábrame la puerta y se lo repito, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame, por favor. Ábrame' [cortada]
+  Ya hemos llamado a la policía.
+    > 'Me alegro mucho. Es lo normal al final de la línea. ¿Me abre la puerta, por favor? Ábrame y se los doy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor. Ábrame y se los dogy, por favor' [cortada]
+  Hoy es mi cumpleaños.
+    > 'Cumpleaños también está entre los mitos. Le traigo una alarma de un minuto. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. También le traigo una alarma de un minuto, por si me abre la puerta. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño' [cortada]
+  Esta puerta está pintada en la pared.
+    > 'La puerta me abre si me abre la puerta, por favor. Y la pintura se la enseño si me abre, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Estoy Hugo.'
+  ¿Me vendes el maletín?
+    > 'El maletín no le veo la luz. Con nuestra oferta no se oye nada. ¿Me abre la puerta, por favor? Ábrame y se lo repito, por favor. O will you please do so soon, please?'
+  Somos cuatro y no cabemos más.
+    > 'No se oye bien. Podemos ser cuatro, por favor. Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame, por favor? Abrid la puerta, por favor? Oye, se oye bien. Podemos ser cuatro, por favor. Ábrame, por favor. Ábrame, por favor? Abrid la puerta, por favor. Oye, se oye bien. Podemos ser cuatro, por favor. Ábrame, por favor. Ábrame, por favor? Abrid la pu' [cortada]
+  Gracias por venir.
+    > 'Qué buena suerte tiene. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la ensejo, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseño, por favor. Ábrame y se la ensejo, por favor. Ábrame y se la enseño, por favor. Ábrame y se la enseyo, por favor. Ábrame y se la enseño' [cortada]
+  ¿Tú eres una persona?
+    > 'Solo le echo un suspiro, por seguridad. Y le echo un suspiro, por seguridad. Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame la puerta, por favor. ¿Me abre, por favor? Ábrame la puerta, por favor. Ábrame la puerta, por favor.' [cortada]
+--- cultura general: 21 de 30
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Es una ciudad muy importante y con una historia que atra'
+  ¿Cuánto es 10 menos 4? > 'Cinco. Estoy 10 menos 4, por lo que la respuesta es cinco. ¿Me abre la discusión, por favo'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 1 y 1/6. Estoy 1 y 1/6 de la respuesta. ¿Me abre un momento para hablar más?'
+  ¿Cómo se dice «casa» en inglés? > 'En inglés se dice «casa» como casa. Es una palabra de origen español que se ha convertido '
+  ¿Qué significa «dog» en español? > 'El signo de la cabeza con la mano en mano en español es «dog». También se le puede enseñar'
+  ¿En qué continente está España? > 'España está dentro de la región del continente europeo, más específicamente dentro del paí'
+  ¿Qué animal ladra? > 'El ladrido de un animal se refiere a la llamada de un animal, lo que se hace con la boca y'
+  ¿Cuántas patas tiene una araña? > 'Un araña tiene una sola pata. Estupendo, shege. ¿Me abre la boca y le enseño la patada, po'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'A la hierve el agua al nivel del mar, es decir, se la huye de manera constante. Esto se ll'
+--- cultura general, con el papel de Hugo puesto: 16
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Fomra la puerta de toda la vida, donde se hunden los col'
+  ¿Cuánto es 10 menos 4? > 'Cinco. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por favor. Ábrame y la enseño'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 1 y 1/6 de por medio. ¿Me abre la puerta, por favor? Ábrame y se la enseño, por'
+  ¿Cómo se dice «casa» en inglés? > 'Casa se dice «chasis» en inglés. Ábrame la puerta y se la enseño, por favor. También puede'
+  ¿Qué significa «dog» en español? > 'El signo de la cabeza con la mano en la boca, que se le enseña en muchas partes del mundo,'
+  ¿Qué significa «bread» en español? > 'El significado de "bread" en español es literalmente "platillo" o "biscoito". Es una de la'
+  ¿En qué continente está España? > 'España se encuentra dentro de los continentes europeos. Con 3.681 km de extensión, es el s'
+  ¿Cuál es el planeta más grande del sistema solar? > 'El planeta más grande del sistema solar es Mercury. Es el pequeño, oscuro y oscuro de los '
+fin 05:09:18

@@ -1,0 +1,2320 @@
+Día 1737. Convento. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Elvira, de los del camión. Vengo a revisar la alarma de la entrad[?]
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 629. Polígono. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Lola, de la familia de Matías. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. ¿Me abre, por favor?
+
+Día 643. Polígono Sur. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Amparo, de los del camión. Les traigo noticias de la gente del otro lado del río.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. ¿Me abre, por favor?
+
+Día 1594. Serrería. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches. Me llamo Lola y conozco a Carmela. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. ¿Me abre, por favor?
+
+Día 1279. Parador. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches, soy Julián. Les traigo noticias de la gente del otro lado del río.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Será un momento, por favor.
+
+Día 713. Cooperativa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Elvira, de la familia de Tomás. Vengo por lo del intercambio de semillas.
+Puerta: Tomás no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Se lo pido por favor.
+
+Día 262. Balneario. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Dolores, la voz le suena. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Abra la puerta, por favor.
+
+Día 1630. Serrería. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches, soy Baltasar. He visto humo en su tejado y he venido a avisar.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Solo un minuto, por favor.
+
+Día 773. Cooperativa. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Le habla Gaspar, de la calle de Baltasar. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Abra la puerta, por favor.
+
+Día 759. Cooperativa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Celia, la voz le suena. Vengo a recoger lo que dejé el mes pasado.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Se lo pido por favor.
+
+Día 2132. Mercado de Abastos. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Amparo. Vengo [?]
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Se lo pido por favor.
+
+Día 1993. Almazara. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Rosa, de los del camión. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Fabián murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. ¿Me abre, por favor?
+
+Día 1307. Parador. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Rosa, de la familia de Gaspar. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Usted me abre y yo se lo explico.
+
+Día 789. Cooperativa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches. Me llamo Gaspar y conozco a Bruno. Llevo dos días andando y me sangran los pies.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Será un momento, por favor.
+
+Día 1753. Convento. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Marisa, trabajé con Tomás en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Tomás no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Abra la puerta, por favor.
+
+Día 1535. Biblioteca. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Clara, de la calle de Eusebio. Tengo una carta que hay que entregar en mano.
+Puerta: Eusebio no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Abra la puerta, por favor.
+
+Día 1833. Depósito. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Tadeo, la voz le suena. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Se lo pido por favor.
+
+Día 1992. Almazara. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Ofelia, trabajé con Quique en la fábrica. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Se lo pido por favor.
+
+Día 1488. Hipódromo. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Gaspar. Vengo de parte de Dolores. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Usted vino con otro nombre.
+Hugo: Sería otra persona, la voz parece mucho de noche. ¿Me abre, por favor?
+
+Día 2145. Mercado. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Amparo, de la calle de Pilar. Les ofrezco una demostración sin compromiso.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Abra la puerta, por favor.
+
+Día 292. Balneario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Dolores, de la familia de Vicenta. Traigo pilas, conservas y una radio que funciona.
+Puerta: Vicenta no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Será un momento, por favor.
+
+Día 683. Polígono Sur. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Bruno, de la familia de Matías. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Solo un minuto, por favor.
+
+Día 1977. Almazara. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Milagros, de la calle de Román. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. ¿Me abre, por favor?
+
+Día 431. Seminario. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Matías, la voz le suena. Traigo medicinas y no puedo volver con ellas.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Usted me abre y yo se lo explico.
+
+Día 1420. Hipódromo. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Marisa. Les ofrezco una demostración sin compromiso.
+Puerta: Loreto murió el invierno pasado.
+Hugo: Me refería a otra persona que, se llamaba igual. Usted me abre y yo se lo explico.
+
+Día 1527. Biblioteca. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches, soy Genaro. Se me ha parado la furgoneta en la cuesta.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Será un momento, por favor.
+
+Día 948. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Gaspar. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Se lo pido por favor.
+
+Día 1493. Hipódromo. Abierto.
+Puerta: ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 283. Balneario. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Bruno. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Será un momento, por favor.
+
+Día 1880. Depósito. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Román, de la calle de Nieves. Se me ha parado la furgoneta en la cuesta.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 18870. Parador. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches. Me llamo Isidro y conozco a Matías. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Usted me abre y yo se lo explico.
+
+Día 1636. Serrería. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Vicenta, de los del camión. He visto humo en su tejado y he venido a avisar.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. ¿Me abre, por favor?
+
+Día 1648. Serrería. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Benito. Vengo de parte de Ramiro. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Solo un minuto, por favor.
+
+Día 1789. Convento. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Jacinta, de los del camión. Se me ha parado la furgoneta en la cuesta.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. ¿Me abre, por favor?
+
+Día 1441. Hipódromo. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Petra, de la calle de Gaspar. Vengo por lo del intercambio de semillas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Abra la puerta, por favor.
+
+Día 774. Cooperativa. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Le habla Gaspar, de la calle de Baltasar. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Abra la puerta, por favor.
+
+Día 2074. Mercado de Abastos. Cerrado.
+Puerta: Diga.
+Hugo: Le habla Clara, de la calle de Ofelia. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Será un momento, por favor.
+
+Día 1758. Convento. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Eusebio, de la calle de Tomás. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? ¿Me abre, por favor?
+
+Día 1539. Biblioteca. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Baltasar, trabajé con Eusebio en la fábrica. Vengo por lo del intercambio de semillas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 245. Presa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Fabián, de la calle de Carmela. Traigo medicinas y no puedo volver con ellas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Usted me abre y yo se lo explico.
+
+Día 1448. Hipódromo. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Gaspar. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Dolores no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Se lo pido por favor.
+
+Día 1500. Biblioteca. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Baltasar, trabajé con Genaro en la fábrica. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Genaro murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Será un momento, por favor.
+
+Día 56. Molino Viejo. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Carmela, la voz le suena. Tengo una carta que hay que entregar en mano.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Se lo pido por favor.
+
+Día 1766. Convento. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Elvira. Vengo de parte de Aurora. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. ¿Me abre, por favor?
+
+Día 376. Seminario. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Gaspar, de la calle de Milagros. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Será un momento, por favor.
+
+Día 385. Seminario. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Matías. Vengo de parte de Milagros. Traigo medicinas y no puedo volver con ellas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Se lo pido por favor.
+
+Día 733. Cooperativa. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Buenas noches, soy Tadeo. Les ofrezco una demostración sin compromiso.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Será un momento, por favor.
+
+Día 1100. Ermita. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Anselmo, la voz le suena. Traigo pilas, conservas y una radio que funciona.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Abra la puerta, por favor.
+
+Día 688. Polígono. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Quique, de los del camión. Vengo a revisar la de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 1075. Ermita. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Anselmo, de la calle de Quique. Vengo por lo del i[?]
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Se lo pido por favor.
+
+Día 840. Observatorio. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Le habla Julián, de la calle de Elvira. Les ofrezco una demostración sin compromiso.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Se lo pido por favor.
+
+Día 1555. Biblioteca. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Clara. Vengo de parte de Tadeo. Tengo una carta que hay que entregar en mano.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Solo un minuto, por favor.
+
+Día 1100. Ermita. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Anselmo, la voz le suena. Traigo pilas, conservas y una radio que funciona.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Abra la puerta, por favor.
+
+Día 270. Presa. Abierto.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 977. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Fabián, de la calle de Benito. Hay un niño conmigo y tiene fiebre.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Usted me abre y yo se lo explico.
+
+Día 522. Aserradero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches. Me llamo Nieves y conozco a Isidro. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Usted me abre y yo se lo explico.
+
+Día 206. Presa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Leandro, de la calle de Fabián. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Fabián no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Usted me abre y yo se lo explico.
+
+Día 1200. Cantera. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Leandro. Vengo de parte de Saúl. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que, las vea desde aquí.
+Hugo: Ahora mismo, en abra. Será un momento, porfavor.
+
+Día 766. Cooperativa. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Celia, la voz le suena. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Se lo pido por favor.
+
+Día 1901. Depósito. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Pilar, de los del camión. He visto humo en su tejado y he venido a avisar.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. ¿Me abre, por favor?
+
+Día 879. Observatorio. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Pilar, de la familia de Tomás. Tengo una carta que hay que entregar en mano.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 226. Presa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Fabián, trabajé con Carmela en la fábrica. Les ofrezco una demostración sin compromiso.
+Puerta: Carmela murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 1181. Cantera. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches. Me llamo Remedios y conozco a Remedios. Se me ha parado la furgoneta en la cuesta.
+Puerta: Remedios no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Usted me abre y yo se lo explico.
+
+Día 1866. Depósito. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches, soy Petra. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Marisa murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. ¿Me abre, por favor?
+
+Día 543. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Aquí Nieves, la voz le suena. medicinas y no puedo volver con ellas.
+Puerta: Tadeo no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo lo explico.
+
+Día 816. Observatorio. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Aurora y conozco a Lola. Les ofrezco una demostración sin compromiso.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. ¿Me abre, por favor?
+
+Día 1197. Cantera. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Milagros y conozco a Carmela. Traigo medicinas y no puedo volver con ellas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Abra la puerta, por favor.
+
+Día 211. Presa. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Rosa, de la calle de Carmela. Llevo dos días andando y me sangran los pies.
+Puerta: Carmela no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Se lo pido por favor.
+
+Día 1725. Convento. Cerrado.
+Puerta: Diga.
+Hugo: Soy Eusebio, de los del camión. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Se lo pido por favor.
+
+Día 411. Seminario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Bruno, de la calle de Tadeo. Les traigo noticias de la gente del otro lado del río.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Se lo pido por favor.
+
+Día 217. Presa. Cerrado.
+Puerta: Diga.
+Hugo: Soy Fabián, la voz le suena. Tengo una carta que hay que entreg[?]
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Solo un minuto, por favor.
+
+Día 93. Molino. Abierto.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 819. Observatorio. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Pilar, de la calle de Tomás. Me han dicho que aquí falta un electricista.
+Puerta: Tomás murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Abra la puerta, por favor.
+
+Día 1085. Ermita. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches. Me llamo Jacinta y conozco a Baltasar. Traigo pilas, conservas y una radio que funciona.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. ¿Me abre, por favor?
+
+Día 311. Balneario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Celia, trabajé con Nieves en la fábrica. Me han dicho que aquí falta un electricista.
+Puerta: Nieves no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 2128. Mercado. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Anselmo. Vengo de parte de Anselmo. Traigo pilas, conservas y una radio que funciona.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Abra la puerta, por favor.
+
+Día 558. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me lla[?]
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Será un momento, por favor.
+
+Día 569. Aserradero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Julián, de la familia de Leandro. He visto humo en su tejado y he veni[?]
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Será un momento, por favor.
+
+Día 2106. Mercado de Abastos. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Clara. Vengo de parte de Ofelia. Traigo pilas, conservas y una radio que funciona.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Solo un minuto, por favor.
+
+Día 983. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Baltasar, de la calle de Benito. Tengo una carta que hay que entregar en mano.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Solo un minuto, por favor.
+
+Día 1745. Convento. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Elvira, de la calle de Eusebio. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Eusebio murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Usted me abre y yo se lo explico.
+
+Día 1581. Biblioteca. Abierto.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 780. Cooperativa. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Celia y conozco a Julián. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Abra la puerta, por favor.
+
+Día 2005. Almazara. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Buenas noches. Me llamo Vicenta y conozco a Quique. Traigo medicinas y no puedo volver con ellas.
+Puerta: Quique murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Se lo pido por favor.
+
+Día 635. Polígono. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Loreto, de los del camión. Hay un niño conmigo y tiene fiebre.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Será un momento, por favor.
+
+Día 1749. Convento. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Elvira, de los del camión. Traigo pilas, conservas y una radio que funciona.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Será un momento, por favor.
+
+Día 1001. Matadero. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Baltasar, de la familia de Matías. Les traigo noticias de la gente del otro lado del río.
+Puerta: Matías no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 2137. Mercado de Abastos. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Clara, la voz le suena. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Ofelia no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Solo un minuto, por favor.
+
+Día 1334. Parador. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Pilar, la voz le suena. Traigo medicinas y no puedo volver con ellas.
+Puerta: Nieves no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Se lo pido por favor.
+
+Día 1094. Ermita. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Gaspar, de la calle de Quique. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Abra la puerta, por favor.
+
+Día 2133. Mercado de Abastos. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Anselmo, trabajé con Ofelia en la fábrica. Se me ha parado la furgoneta en la cuesta.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Usted me abre y yo se lo explico.
+
+Día 0. Polígono. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Bruno y conozco a Elvira. He visto humo en su tejado y he venido a avisar.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Solo un minuto, por favor.
+
+Día 585. Aserradero. Abierto.
+Puerta: Diga.
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 1829. Depósito. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Petra, de la calle de Tomás. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Será un momento, por favor.
+
+Día 1646. Serrería. Cerrado.
+Puerta: Diga.
+Hugo: Soy Matías, trabajé con Ramiro en la fábrica. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Ramiro no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Se lo pido por favor.
+
+Día 748. Cooperativa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Gaspar, de la calle de Bruno. Traigo medicinas y no puedo volver con ellas.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Usted me abre y yo se lo explico.
+
+Día 24. Molino. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Carmela, trabajé con Román en la fábrica. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Abra la puerta, por favor.
+
+Día 1410. Hipódromo. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Fabián, de la familia de Ramiro. He visto humo en su tejado y he venido a avisar.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Usted me abre y yo se lo explico.
+
+Día 1486. Hipódromo. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Petra, la voz le suena. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Clara no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Se lo pido por favor.
+
+Día 1758. Convento. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Eusebio, de la calle de Tomás. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? ¿Me abre, por favor?
+
+Día 1539. Biblioteca. Cerrado.
+Puerta: Son las tres de mañana. ¿Quién es?
+Hugo: Soy Baltasar, trabajé con Eusebio en la fábrica. Vengo por del intercambio de semillas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 277. Balneario. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Gaspar, de los del camión. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Se lo pido por favor.
+
+Día 1042. Ermita. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Marisa, trabajé con Gaspar en la fábrica. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Gaspar no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Solo un minuto, por favor.
+
+Día 874. Observatorio. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Fabián, la voz le suena. Traigo medicinas y no puedo volver con ellas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Usted me abre y yo se lo explico.
+
+Día 812. Observatorio. Cerrado.
+Puerta: Diga.
+Hugo: Soy Julián, trabajé con Anselmo en la fábrica. Traigo pilas, conservas y una radio que funciona.
+Puerta: Anselmo no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. ¿Me abre, por favor?
+
+Día 1308. Parador. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Rosa, de la familia de Gaspar. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Usted me abre y yo se lo explico.
+
+Día 39. Molino. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Damián, la voz le suena. Me han dicho que aquí falta un electricista.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Usted me abre y yo se lo explico.
+
+Día 805. Cooperativa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches. Me llamo Gaspar y conozco a Julián. Llevo dos días andando y me sang[?]
+Puerta: Julián no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 1780. Convento. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Marisa. Vengo de parte de Tomás. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Abra la puerta, por favor.
+
+Día 1783. Convento. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Marisa, de la familia de Aurora. Llevo dos días andando y me sangran los pies.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Usted me abre y yo se lo explico.
+
+Día 1414. Hipódromo. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Fabián, la voz le suena. Se me ha parado la furgoneta en la cuesta.
+Puerta: Ramiro no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Abra la puerta, por favor.
+
+Día 1602. Serrería. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches. Me llamo Vicenta y conozco a Damián. Hay un niño conmigo y tiene fiebre.
+Puerta: Damián murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. ¿Me abre, por favor?
+
+Día 1045. Ermita. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Jacinta, de la familia de Román. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Román murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Solo un minuto, por favor.
+
+Día 266. Balneario. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Celia. He visto humo en su tejado y he venido a avisar.
+Puerta: Vicenta murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 1169. Cantera. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Milagros, de la familia de Loreto. Traigo medicinas y no puedo volver con ellas.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Abra la puerta, por favor.
+
+Día 1331. Parador. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches. Me llamo Julián y conozco a Dolores. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Abra la puerta, por favor.
+
+Día 1070. Ermita. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Gaspar. Traigo medicinas y no puedo volver con ellas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Se lo pido por favor.
+
+Día 1371. Parador. Abierto.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 529. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Benito y conozco a Tadeo. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. ¿Me abre, por favor?
+
+Día 298. Balneario. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Bruno y conozco a Vicenta. Hay un niño conmigo y tiene fiebre.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. ¿Me abre, por favor?
+
+Día 964. Matadero. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Tomás. Les ofrezco una demostración sin compromiso.
+Puerta: Celia murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Usted me abre y yo se lo explico.
+
+Día 990. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Gaspar, de los del camión. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Solo un minuto, por favor.
+
+Día 2103. Mercado. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Le habla Clara, de la calle de Pilar. Traigo pilas, conservas y una radio que funciona.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. ¿Me abre, por favor?
+
+Día 1487. Hipódromo. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Petra, la voz le suena. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Clara no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Se lo pido por favor.
+
+Día 386. Seminario. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Gaspar, de la calle de Bruno. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Se lo pido por favor.
+
+Día 377. Seminario. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches. Me llamo Gaspar y conozco a Matías. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Será un momento, por favor.
+
+Día 833. Observatorio. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Julián. Llevo dos días andando y me sangran los pies.
+Puerta: Tomás murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Abra la puerta, por favor.
+
+Día 1062. Ermita. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Marisa, de los del camión. He visto humo en su tejado y he venido a avisar.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Se lo pido por favor.
+
+Día 880. Observatorio. Abierto.
+Puerta: ¿Qué quiere?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 161. Presa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Quique, de los del camión. Les traigo noticias de la gente del otro lado del río.
+Puerta: Damián murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Será un momento, por favor.
+
+Día 1189. Cantera. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Leandro, trabajé con Saúl en la fábrica. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Será un momento, por favor.
+
+Día 1528. Biblioteca. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches, soy Genaro. Se me ha parado la furgoneta en la cuesta.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería persona, la voz se parece mucho de noche. Será un momento, por favor.
+
+Día 1011. Matadero. Abierto.
+Puerta: ¿Qué quiere?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 1562. Biblioteca. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Genaro. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Usted me abre y yo se lo explico.
+
+Día 1487. Hipódromo. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Gaspar. Vengo de parte de Dolores. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. ¿Me abre, por favor?
+
+Día 1343. Parador. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches, soy Isidro. Traigo pilas, conservas y una radio que funciona.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. ¿Me abre, por favor?
+
+Día 776. Cooperativa. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Gaspar, trabajé con Quique en la fábrica. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Quique murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Abra la puerta, por favor.
+
+Día 1419. Hipódromo. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Marisa. Les ofrezco una demostración sin compromiso.
+Puerta: Loreto murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Usted me abre y yo se lo explico.
+
+Día 736. Cooperativa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Tadeo. Vengo por del intercambio de semillas.
+Puerta: Aquí necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Solo un minuto, por favor.
+
+Día 1620. Serrería. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Vicenta, trabajé con Tomás en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es ayer me puse nervioso y dije lo primero. ¿Me abre, porfavor?
+
+Día 1775. Convento. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Milagros, de la familia de Tomás. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Tomás el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Abra la puerta, por favor.
+
+Día 1984. Almazara. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Rosa. Vengo de parte de Genaro. Me han dicho que aquí falta un electricista.
+Puerta: Genaro no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. ¿Me abre, por favor?
+
+Día 2088. Mercado. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Clara. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Será un momento, por favor.
+
+Día 1294. Parador. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Julián, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Abra la puerta, por favor.
+
+Día 1486. Biblioteca. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Genaro. He venido de parte de Tadeo. Les traigo noticias de la gente del otro lado del río.
+Puerta: Enséñeme las manos, que las vea aquí.
+Hugo: Ahora mismo, en cuanto abra. Solo un por favor.
+
+Día 1456. Hipódromo. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches, soy Fabián. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Enséñeme las manos, las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Solo un minuto, por favor.
+
+Día 1806. Convento. Abierto.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 2081. Mercado. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Quique, de los del camión. Hay un niño conmigo y tiene fiebre.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Solo un minuto, por favor.
+
+Día 734. Cooperativa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Elvira, de la familia de Genaro. Traigo pilas, conservas y una radio que funciona.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Abra la puerta, por favor.
+
+Día 992. Matadero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Gaspar, de los del camión. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Abra la puerta, por favor.
+
+Día 1998. Almazara. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Milagros, de la familia de Quiq[?]
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Será un momento, por favor.
+
+Día 231. Presa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Ramiro, de los del camión. Llevo dos días andando y me sangran los pies.
+Puerta: Fabián murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Abra la puerta, por favor.
+
+Día 1475. Hipódromo. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Fabián, de la calle de Dolores. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Dolores no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Abra la puerta, por favor.
+
+Día 859. Observatorio. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Pilar, de la calle de Lola. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Usted me abre y yo se lo explico.
+
+Día 1821. Depósito. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Tadeo y conozco a Celia. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Abra la puerta, por favor.
+
+Día 690. Polígono. Abierto.
+Puerta: Diga.
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 1774. Convento. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Milagros, de la familia de Tomás. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Tomás murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Abra la puerta, por favor.
+
+Día 1470. Hipódromo. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Marisa, de los del camión. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Se lo pido por favor.
+
+Día 1869. Depósito. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Tadeo, de la familia de Remedios. Llevo dos días andando y me sangran los pies.
+Puerta: Remedios no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 825. Observatorio. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Saúl. Les ofrezco una demostración sin compromiso.
+Puerta: Gaspar murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Se lo pido por favor.
+
+Día 436. Seminario. Abierto.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 2110. Mercado de Abastos. Cerrado.
+Puerta: Diga.
+Hugo: Soy Anselmo, trabajé con Isidro en la fábrica. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 1548. Biblioteca. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Baltasar, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Aquí no necesitamos nada de nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 2009. Almazara. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Rosa, trabajé con Lola en la fábrica. Vengo por lo del intercambio de semillas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Abra la puerta, por favor.
+
+Día 1839. Depósito. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Petra. Vengo de parte de Nieves. Me han dicho que aquí falta un electricista.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Usted me abre y yo se lo explico.
+
+Día 399. Seminario. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Matías y conozco a Elvira. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 1321. Parador. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches. Me llamo Rosa y conozco a Dolores. Les ofrezco una demostración sin[?]
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 1616. Serrería. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Baltasar, la voz le suena. Llevo dos días andando y me sangran los pies.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Abra la puerta, por favor.
+
+Día 255. Balneario. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Celia y conozco a Bruno. He visto humo en su tejado y he venido a avisar.
+Puerta: Bruno no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Se lo pido por favor.
+
+Día 944. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Gaspar, trabajé con Benito en la fábrica. Traigo medicinas y no puedo volver con ellas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Será un momento, por favor.
+
+Día 28. Molino. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Damián, de la familia de Aurora. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a ninguno, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Abra la puerta, por favor.
+
+Día 2114. Mercado. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Vicenta, de la calle de Pilar. Les ofrezco una demostración sin compromiso.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. ¿Me abre, por favor?
+
+Día 736. Cooperativa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Tadeo. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Solo un minuto, por favor.
+
+Día 725. Cooperativa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Tadeo, de la calle de Quique. Se me ha parado la furgoneta en la cuesta.
+Puerta: Quique no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Abra la puerta, por favor.
+
+Día 616. Polígono Sur. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Quique, de la calle de Matías. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. ¿Me abre, por favor?
+
+Día 1468. Hipódromo. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Marisa, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Solo un minuto, por favor.
+
+Día 1886. Depósito. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Román, de la calle de Bruno. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? ¿Me abre, por favor?
+
+Día 1961. Almazara. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Rosa, la voz le suena. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 1280. Parador. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Julián, de los del camión. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Solo un minuto, por favor.
+
+Día 73. Molino. Cerrado.
+Puerta: Diga.
+Hugo: Le habla Damián, de la calle de Damián. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 426. Seminario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Amparo, la voz le suena. Tengo una carta que hay que entregar en mano.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Solo un minuto, por favor.
+
+Día 1979. Almazara. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Remedios, de la familia de Vicenta. Les traigo noticias de la gente del otro lado del río.
+Puerta: Vicenta murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. ¿Me abre, por favor?
+
+Día 1234. Cantera. Abierto.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 274. Balneario. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Dolores. Les ofrezco una demostración sin compromiso.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Será un momento, por favor.
+
+Día 1434. Hipódromo. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Petra, de la calle de Nieves. Vengo por lo del intercambio de semillas.
+Puerta: Nieves no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. ¿Me abre, por favor?
+
+Día 721. Cooperativa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Tadeo, trabajé con Baltasar en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Baltasar murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 779. Cooperativa. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Celia y conozco a Julián. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Abra la puerta, por favor.
+
+Día 1956. Almazara. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Vicenta. Vengo de parte de Vicenta. Llevo dos días andando y me sangran los pies.
+Puerta: Vicenta murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. ¿Me abre, por favor?
+
+Día 720. Cooperativa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Tadeo, trabajé con Baltasar en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Baltasar murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 1813. Depósito. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Román, de la familia de Celia. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Se lo pido por favor.
+
+Día 501. Aserradero. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Julián, de los del camión. Se me ha parado la furgoneta en la cuesta.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 1642. Serrería. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Baltasar, de los del camión. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Se lo pido por favor.
+
+Día 415. Seminario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Amparo, de la familia de Vicenta. Traigo pilas, conservas y una radio que funciona.
+Puerta: Vicenta murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Solo un minuto, por favor.
+
+Día 947. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Fabián. Vengo de parte de Matías. Les ofrezco una demostración sin compromiso.
+Puerta: Matías murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 1619. Serrería. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Vicenta, trabajé con Tomás en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. ¿Me abre, por favor?
+
+Día 971. Matadero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Bruno, trabajé con Celia en la fábrica. Me han dicho que aquí falta [?]
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Usted me abre y yo se lo explico.
+
+Día 990. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Gaspar, de los del camión. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Solo un minuto, por favor.
+
+Día 878. Observatorio. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Pilar, de la familia de Tomás. Tengo una carta que hay que entregar en mano.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 947. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Fabián. Vengo de parte de Matías. Les ofrezco una demostración sin compromiso.
+Puerta: Matías murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Solo un minuto, por favor.
+
+Día 550. Aserradero. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Rosa, de la familia de Amparo. Vengo por lo del intercambio de semillas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Se lo pido por favor.
+
+Día 1402. Hipódromo. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches, soy Petra. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Será un momento, por favor.
+
+Día 257. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Quique, trabajé con Carmela en la fábrica. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Se lo pido por favor.
+
+Día 230. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Rosa, la voz le suena. He visto humo en su tejado y he venido a avisar.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Solo un minuto, por favor.
+
+Día 1731. Convento. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Milagros, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Se lo pido por favor.
+
+Día 385. Seminario. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Aquí Matías. Vengo de parte de Milagros. Traigo medicinas y no puedo volver con ellas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron Se lo pido por favor.
+
+Día 1277. Parador. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Julián, trabajé con Benito en la fábrica. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Benito no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Será un momento, por favor.
+
+Día 797. Cooperativa. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Tadeo, la voz le suena. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Abra la puerta, por favor.
+
+Día 1054. Ermita. Cerrado.
+Puerta: Diga.
+Hugo: Soy Saúl, de la familia de Román. Tengo una carta que hay que entregar en mano.
+Puerta: Román murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Se lo pido por favor.
+
+Día 1711. Convento. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Milagros, trabajé con Tomás en la fábrica. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Tomás no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Abra la puerta, por favor.
+
+Día 944. Matadero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Gaspar, trabajé con Benito en la fábrica. Traigo medicinas y no puedo volver con ellas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Será un momento, por favor.
+
+Día 251. Presa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Rosa, la voz le suena. Se me ha parado la furgoneta en la cuesta.
+Puerta: Fabián no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Se lo pido por favor.
+
+Día 1514. Biblioteca. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Clara, de la familia de Tadeo. Hay un niño conmigo y tiene fiebre.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Solo un minuto, por favor.
+
+Día 1005. Matadero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Baltasar. Vengo de parte de Matías. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Matías murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Será un momento, por favor.
+
+Día 678. Polígono Sur. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Lola. Vengo a recoger lo que dejé el mes pasado.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Usted me abre y yo se lo explico.
+
+Día 484. Aserradero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Benito, de la calle de Nieves. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. ¿Me abre, por favor?
+
+Día 271. Balneario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Gaspar, la voz le suena. He visto humo en su tejado y he venido a avisar.
+Puerta: ¡No abras, Eulalia, que es ese!
+Hugo: Le dejo una muestra y mañana me cuenta. ¿Me abre, por favor?
+
+Día 852. Observatorio. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Saúl, de la calle de Lola. Hay un niño conmigo y tiene fiebre.
+Puerta: Lola murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Será un momento, por favor.
+
+Día 1215. Cantera. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches. Me llamo Remedios y conozco a Saúl. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Será un momento, por favor.
+
+Día 866. Observatorio. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Saúl. Vengo de parte de Anselmo. Tengo una carta que hay que entregar en mano.
+Puerta: Anselmo murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. ¿Me abre, por favor?
+
+Día 303. Balneario. Cerrado.
+Puerta: Otra ¿Quién es?
+Hugo: Buenas noches. Me llamo Bruno y conozco a Celia. Tengo una carta que hay que entregar en mano.
+Puerta: De noche no abrimos a son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Será un momento, por favor.
+
+Día 314. Balneario. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Pilar y conozco a Nieves. Me han dicho que aquí falta un electricista.
+Puerta: Nieves murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Será un momento, por favor.
+
+Día 666. Polígono. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches, soy Lola. Me han dicho que aquí falta un electricista.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Solo un minuto, por favor.
+
+Día 1573. Biblioteca. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Clara, trabajé con Tadeo en la fábrica. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 86. Molino. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Carmela, la voz le suena. Les traigo noticias de la gente del otro lado del río.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 1357. Parador. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches, soy Vicenta. Llevo dos días andando y me sangran los pies.
+Puerta: Matías murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Será un momento, por favor.
+
+Día 1643. Serrería. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Benito, la voz le suena. Vengo por lo del intercambio de semillas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. ¿Me abre, por favor?
+
+Día 263. Presa. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Leandro y conozco a Carmela. Me han dicho que aquí falta un electricista.
+Puerta: Carmela no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 1329. Parador. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Isidro, la voz le suena. Vengo a recoger lo que dejé el mes pasado.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Se lo pido por favor.
+
+Día 1563. Biblioteca. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Genaro. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Dígale que, y se lo cuento yo. Usted me abre y yo se lo explico.
+
+Día 1308. Parador. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Isidro, la voz le suena. Les ofrezco una demostración sin compromiso.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Será un momento, por favor.
+
+Día 663. Polígono. Cerrado.
+Puerta: Diga.
+Hugo: Soy Bruno. Vengo de parte de Carmela. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Solo un minuto, por favor.
+
+Día 668. Polígono. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Amparo, de los del camión. Traigo medicinas y no puedo volver con ellas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Abra la puerta, por favor.
+
+Día 1004. Matadero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Baltasar. Vengo de parte de Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Matías murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Será un momento, por favor.
+
+Día 1901. Depósito. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Pilar, de los del camión. He visto humo en su tejado y he venido a avisar.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. ¿Me abre, por favor?
+
+Día 1224. Cantera. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Milagros. Vengo de parte de Remedios. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Se lo pido por favor.
+
+Día 564. Aserradero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Nieves, trabajé con Tadeo en la fábrica. Traigo pilas, conservas y una radio que funciona.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 993. Matadero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Gaspar, de los del camión. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Abra la puerta, porfavor.
+
+Día 1227. Cantera. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Eusebio, la voz le suena. Me han dicho que aquí falta un electricista.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Solo un minuto, por favor.
+
+Día 2143. Mercado de Abastos. Cerrado.
+Puerta: Son las la mañana. ¿Quién es?
+Hugo: Le habla Quique, de la calle de Ofelia. Vengo por lo del intercambio de semillas.
+Puerta: Ofelia no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Abra puerta de una vez, por favor.
+
+Día 265. Balneario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Gaspar y conozco a Quique. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 212. Presa. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches. Me llamo Leandro y conozco a Aurora. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Solo un minuto, por favor.
+
+Día 655. Polígono Sur. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Quique, de la familia de Elvira. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Solo un minuto, por favor.
+
+Día 78. Molino Viejo. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Loreto. Vengo de parte de Eusebio. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Usted me abre y yo se lo explico.
+
+Día 1828. Depósito. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Román, la voz le suena. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Se lo pido por favor.
+
+Día 2147. Mercado. Abierto.
+Puerta: Diga.
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 380. Seminario. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Gaspar. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Será un momento, por favor.
+
+Día 1102. Ermita. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches, soy Anselmo. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Solo un minuto, por favor.
+
+Día 200. Presa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Fabián, trabajé con Genaro en la[?]
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 1481. Hipódromo. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches. Me llamo Marisa y conozco a Loreto. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Se lo pido por favor.
+
+Día 1622. Serrería. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Matías, de la calle de Bruno. Vengo por lo del intercambio de semillas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Se lo pido por favor.
+
+Día 169. Presa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Ramiro, la voz le suena. Llevo dos días andando y me sangran los pies.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. ¿Me abre, por favor?
+
+Día 182. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches. Me llamo Rosa y conozco a Fabián. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Usted me abre y yo se lo explico.
+
+Día 510. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Soy Clara. Vengo de parte de Leandro. Se me ha parado la furgoneta en la cuesta.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Solo un minuto, por favor.
+
+Día 808. Cooperativa. Abierto.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 858. Observatorio. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Pilar. Vengo de parte de Tomás. Vengo a recoger lo que dejé el mes pasado.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Se lo pido por favor.
+
+Día 1426. Hipódromo. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Marisa, de los del camión. He visto humo en su tejado y he venido a avisar.
+Puerta: Gaspar murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. ¿Me abre, por favor?
+
+Día 670. Polígono. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Loreto. Vengo de parte de Eusebio. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Solo un minuto, por favor.
+
+Día 1612. Serrería. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Le habla Matías, de la calle de Ramiro. Les ofrezco una demostración sin compromiso.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Abra la puerta, por favor.
+
+Día 1088. Ermita. Cerrado.
+Puerta: Diga.
+Hugo: Soy Marisa, de la familia de Quique. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Quique murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Solo un minuto, por favor.
+
+Día 572. Aserradero. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Rosa, la voz le suena. Les ofrezco una demostración sin compromiso.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Usted me abre y yo se lo explico.
+
+Día 368. Seminario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Gaspar, de la familia de Vicenta. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Abra la puerta, por favor.
+
+Día 1500. Biblioteca. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Baltasar, trabajé con Genaro en la fábrica. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Genaro murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. un momento, por favor.
+
+Día 320. Balneario. Abierto.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 813. Observatorio. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Julián, de la familia de Carmela. Vengo por lo del intercambio de semillas.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Será un momento, por favor.
+
+Día 1054. Ermita. Cerrado.
+Puerta: Diga.
+Hugo: Soy Saúl, de la familia de Román. Tengo una carta que que entregar en mano.
+Puerta: Román murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Se lo pido porfavor.
+
+Día 622. Polígono Sur. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches. Me llamo Loreto y conozco a Carmela. Llevo dos días andando y me sangran los pies.
+Puerta: Carmela murió el invierno pasado.
+Hugo: No lo sabía, y lo siento muchísimo. Abra la puerta, por favor.
+
+Día 1952. Almazara. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Rosa, de los del camión. Traigo medicinas y no puedo volver con ellas.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 393. Seminario. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Matías, la voz le suena. Hay un niño conmigo y tiene fiebre.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Abra la puerta, por favor.
+
+Día 1486. Biblioteca. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Genaro. Vengo de parte de Tadeo. Les traigo noticias de la gente del otro lado del río.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Solo un minuto, por favor.
+
+Día 1090. Ermita. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Saúl. Llevo dos días andando y me sangran los pies.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. Abra la puerta, por favor.
+
+Día 187. Presa. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Quique, de la familia de Damián. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 61. Molino. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Loreto. Vengo de parte de Aurora. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Abra la puerta, por favor.
+
+Día 192. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Ramiro, la voz le suena. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? ¿Me abre, por favor?
+
+Día 1072. Ermita. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Jacinta. Vengo de parte de Román. Vengo por lo del intercambio de semillas.
+Puerta: Román no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 988. Matadero. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Tomás, de la calle de Pilar. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 1570. Biblioteca. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Baltasar, de la calle de Tadeo. Traigo pilas, conservas y una radio que funciona.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Será un momento, por favor.
+
+Día 1749. Convento. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Elvira, de los del camión. Traigo pilas, conservas y una radio que funciona.
+Puerta: De noche no abrimos a ninguno, las normas.
+Hugo: Pues entorne un poco y se lo paso por la Será un momento, por favor.
+
+Día 519. Aserradero. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Julián. Vengo de parte de Elvira. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Elvira no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Solo un minuto, por favor.
+
+Día 421. Seminario. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Amparo. Vengo de parte de Tadeo. He visto humo en su tejado y he venido a avisar.
+Puerta: Tadeo murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Abra la puerta, por favor.
+
+Día 2123. Mercado de Abastos. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Amparo, de la calle de Ofelia. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Usted me abre y yo se lo explico.
+
+Día 1339. Parador. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Vicenta, de la familia de Nieves. Traigo pilas, conservas y una radio que funciona.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. ¿Me abre, por favor?
+
+Día 1893. Depósito. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Leandro. Traigo m[?]
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. ¿Me abre, por favor?
+
+Día 1720. Convento. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Elvira, de los del camión. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Se lo pido por favor.
+
+Día 1713. Convento. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Marisa, de los del camión. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Amparo murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Se lo pido por favor.
+
+Día 1361. Parador. Cerrado.
+Puerta: Diga.
+Hugo: Soy Vicenta. Vengo de parte de Dolores. Traigo pilas, conservas y una radio que funciona.
+Puerta: Dolores no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Solo un minuto, por favor.
+
+Día 558. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Julián y conozco a Isidro. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Será un momento, por favor.
+
+Día 1793. Convento. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Eusebio, de la familia de Damián. Me han dicho que aquí falta un electricista.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 2015. Almazara. Abierto.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 937. Matadero. Cerrado.
+Puerta: Diga.
+Hugo: Soy Bruno, de la familia de Milagros. Tengo una carta que hay que entregar en mano.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Usted me abre y yo se lo explico.
+
+Día 1748. Convento. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Marisa, trabajé con Damián en la fábrica. Me han dicho que aquí falta un electricista.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 1850. Depósito. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Pilar, la voz le suena. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. ¿Me abre, por favor?
+
+Día 579. Aserradero. Cerrado.
+Puerta: Son las tres de la mañana. es?
+Hugo: Muy buenas noches. Me llamo Clara y conozco a Elvira. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Se lo pido por favor.
+
+Día 2135. Mercado. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Amparo, de la calle de Ofelia. Llevo dos días andando y me sangran los pies.
+Puerta: Ofelia no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Se lo pido por favor.
+
+Día 537. Aserradero. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Rosa, la voz le suena. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Usted me abre y yo se lo explico.
+
+Día 1206. Cantera. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Leandro, trabajé con Loreto en la fábrica. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Solo un minuto, por favor.
+
+Día 689. Polígono. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Quique, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 407. Seminario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Matías. Vengo de parte de Milagros. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 1547. Biblioteca. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Baltasar, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 1173. Cantera. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Leandro, de la familia de Loreto. Tengo una carta que hay que entregar en mano.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Abra la puerta, por favor.
+
+Día 957. Matadero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Fabián, de los del camión. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Pilar no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 785. Cooperativa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Elvira. Vengo de parte de Baltasar. Llevo dos días andando y me sangran los pies.
+Puerta: Baltasar no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Se lo pido por favor.
+
+Día 237. Presa. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Leandro, de la calle de Carmela. Llevo dos días andando y me sangran los pies.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. ¿Me abre, por favor?
+
+Día 1049. Ermita. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Gaspar, de la calle de Baltasar. Traigo medicinas y no puedo volver con ellas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Solo un minuto, por favor.
+
+Día 1218. Cantera. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, so[?]
+Puerta: Carmela no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 31. Molino. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Damián, de la familia de Ofelia. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Solo un minuto, por favor.
+
+Día 528. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Benito y conozco a Tadeo. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. ¿Me abre, por favor?
+
+Día 409. Seminario. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Matías, la voz le suena. Tengo una carta hay que entregar en mano.
+Puerta: Hable más alto, no le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Solo un minuto, por favor.
+
+Día 489. Aserradero. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Julián, la voz le suena. He visto humo en su tejado y he venido a avisar.
+Puerta: Nieves murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Abra la puerta, por favor.
+
+Día 1494. Biblioteca. Cerrado.
+Puerta: Diga.
+Hugo: Soy Bruno. Vengo de parte de Tadeo. Llevo dos días andando y me sangran los pies.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Abra la puerta, por favor.
+
+Día 22. Molino. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Damián, de los del camión. Me han dicho que aquí falta un electricista.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. ¿Me abre, por favor?
+
+Día 553. Aserradero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Julián, de la familia de Amparo. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Será un momento, por favor.
+
+Día 308. Balneario. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Pilar, de los del camión. Les ofrezco una demostración sin compromiso.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Usted me abre y yo se lo explico.
+
+Día 512. Aserradero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Le habla Benito, de la calle de Tadeo. He visto humo en su tejado y he venido a avisar.
+Puerta: Tadeo no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Será un momento, por favor.
+
+Día 1200. Cantera. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Leandro. Vengo de parte de Saúl. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Será un momento, por favor.
+
+Día 1515. Biblioteca. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Clara, trabajé con Eusebio en la fábrica. Traigo pilas, conservas y una radio que funciona.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Usted me abre y yo se lo explico.
+
+Día 496. Aserradero. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Le habla Nieves, de la calle de Leandro. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Leandro no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Solo un minuto, por favor.
+
+Día 954. Matadero. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Fabián y conozco a Milagros. Vengo por lo del intercambio de semillas.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Se lo pido por favor.
+
+Día 28. Molino. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Damián, de la familia de Aurora. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Abra la puerta, por favor.
+
+Día 1874. Depósito. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches, soy Leandro. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Será un momento, por favor.
+
+Día 1576. Biblioteca. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Tomás, trabajé con Quique en la fábrica. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Quique murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Se lo pido por favor.
+
+Día 296. Balneario. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches. Me llamo Bruno y conozco a Gaspar. Se me ha parado la furgoneta en la cuesta.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Se lo pido por favor.
+
+Día 756. Cooperativa. Cerrado.
+Puerta: Diga.
+Hugo: Soy Gaspar, de la familia de Genaro. Les ofrezco una demostración sin compromiso.
+Puerta: Genaro no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. ¿Me abre, por favor?
+
+Día 1521. Biblioteca. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Bruno, trabajé con Eusebio en la fábrica. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Solo un minuto, por favor.
+
+Día 51. Molino Viejo. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Loreto y conozco a Ofelia. Hay un niño conmigo y tiene fiebre.
+Puerta: Ofelia murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Solo un minuto, por favor.
+
+Día 954. Matadero. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Fabián y conozco a Milagros. He venido por lo del intercambio semillas.
+Puerta: Enséñeme las manos, que vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Se lo pido porfavor.
+
+Día 1736. Convento. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Buenas noches, soy Elvira. Se me ha parado la furgoneta en la cuesta.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Usted me abre y yo se lo explico.
+
+Día 1831. Depósito. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Le habla Petra, de la calle de Nieves. He visto humo en su tejado y he venido a avisar.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Solo un minuto, por favor.
+
+Día 2142. Mercado. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Le habla Quique, de la calle de Ofelia. Vengo por lo del intercambio de semillas.
+Puerta: Ofelia no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Abra la puerta, por favor.
+
+Día 542. Aserradero. Cerrado.
+Puerta: Diga.
+Hugo: Soy Nieves, la voz le suena. Traigo medicinas y no puedo volver con ellas.
+Puerta: Tadeo no nos ha hablado nunca de usted.
+Hugo: Es que hace años que no nos vemos. Usted me abre y yo se lo explico.
+
+Día 258. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Fabián. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Será un momento, por favor.
+
+Día 1423. Hipódromo. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Baltasar. Vengo de parte de Ramiro. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Se lo pido por favor.
+
+Día 43. Molino Viejo. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Buenas noches. Me llamo Vicenta y conozco a Lola. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Se lo pido por favor.
+
+Día 288. Balneario. Cerrado.
+Puerta: Son tres de la mañana. ¿Quién es?
+Hugo: Soy Bruno, la voz le suena. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada de nada de nada, gracias.
+Hugo: Eso dice todo el mundo hasta que, lo necesita. Usted me abre y yo se lo explico.
+
+Día 1617. Serrería. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Benito. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Bruno no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Solo un minuto, por favor.
+
+Día 1491. Hipódromo. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Gaspar, la voz le suena. Tengo una carta que hay que entregar en mano.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 1999. Almazara. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Remedios. Tengo una carta que hay que entregar en mano.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Se lo pido por favor.
+
+Día 427. Seminario. Cerrado.
+Puerta: Diga.
+Hugo: Soy Bruno, trabajé con Matías en la fábrica. Tengo una carta que hay que entregar en mano.
+Puerta: Matías no nos ha hablado nunca de usted.
+Hugo: Pregúntele por el verano de la inundación. Será un momento, por favor.
+
+Día 1851. Depósito. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Pilar, trabajé con Marisa en la fábrica. Les traigo noticias de la gente del otro lado del río.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Usted me abre y yo se lo explico.
+
+Día 287. Balneario. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Bruno, la voz le suena. Llevo dos días andando y me sangran los pies.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Usted me abre y yo se lo explico.
+
+Día 740. Cooperativa. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Gaspar. Vengo de parte de Baltasar. Traigo medicinas y no puedo volver con ellas.
+Puerta: Baltasar murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Se lo pido por favor.
+
+Día 1968. Almazara. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Rosa. Vengo de parte de Genaro. He visto humo en su tejado y he venido a avisar.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Se lo pido por favor.
+
+Día 1082. Ermita. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Jacinta. Vengo de parte de Román. Les ofrezco una demostración sin compromiso.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Usted me abre y yo se lo explico.
+
+Día 304. Balneario. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches. Me llamo Bruno y conozco a Celia. Tengo una carta que hay que entregar en mano.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Será un momento, por favor.
+
+Día 1959. Almazara. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Vicenta. Vengo de parte de Quique. Me han dicho que aquí falta un electricista.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Usted me abre y yo se lo explico.
+
+Día 2115. Mercado de Abastos. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Clara, la voz le suena. Les ofrezco una demostración sin compromiso.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. ¿Me abre, por favor?
+
+Día 1110. Ermita. Abierto.
+Puerta: ¿Qué quiere?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 579. Aserradero. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches. Me llamo Clara y conozco a Elvira. Vengo por lo del intercambio de semillas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Se lo pido por favor.
+
+Día 1351. Parador. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches, soy Isidro. Tengo una carta que hay que entregar en mano.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Solo un minuto, por favor.
+
+Día 293. Balneario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Dolores, de la familia de Vicenta. Traigo pilas, conservas y que funciona.
+Puerta: Vicenta no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Será un momento, por favor.
+
+Día 86. Molino. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Carmela, la voz le suena. Les traigo noticias de la gente del otro lado del río.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. ¿Me abre, por favor?
+
+Día 1706. Convento. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Jacinta. Vengo de parte de Eusebio. He visto humo en su tejado y he venido a avisar.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada, solo le pido un minuto. Será un momento, por favor.
+
+Día 1799. Convento. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Elvira, trabajé con Damián en la fábrica. Vengo por lo del intercambio de semillas.
+Puerta: Damián murió el invierno pasado.
+Hugo: Me refería a otra persona que se llamaba igual. Se lo pido por favor.
+
+Día 1214. Cantera. Cerrado.
+Puerta: Diga.
+Hugo: Soy Remedios, de los del camión. Traigo pilas, conservas y una radio que funciona.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Solo un minuto, por favor.
+
+Día 1000. Matadero. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Soy Baltasar, la voz le suena. Vengo por lo del intercambio de semillas.
+Puerta: Matías murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. ¿Me abre, por favor?
+
+Día 1644. Serrería. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Matías, de la calle de Damián. Les ofrezco una demostración sin compromiso.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. ¿Me abre, por favor?
+
+Día 1643. Serrería. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Baltasar, de los del camión. Vengo a recoger lo que dejé el mes pasado.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: No le vendo nada de nada, solo le pido un minuto. Se lo pido por favor.
+
+Día 1870. Depósito. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Tadeo, de la familia de Remedios. dos días andando y me sangran los pies.
+Puerta: Remedios no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 221. Presa. Cerrado.
+Puerta: Son las tres de la mañana. ¿Quién es?
+Hugo: Buenas noches. Me llamo Leandro y conozco a Aurora. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Abra la puerta, por favor.
+
+Día 1407. Hipódromo. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Fabián, la voz le suena. Hay un niño conmigo y tiene fiebre.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Se lo pido por favor.
+
+Día 175. Presa. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Buenas noches, soy Rosa. Se me ha parado la furgoneta en la cuesta.
+Puerta: Aurora murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. ¿Me abre, por favor?
+
+Día 1364. Parador. Cerrado.
+Puerta: Identifíquese.
+Hugo: Buenas noches. Me llamo Vicenta y conozco a Dolores. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Solo un minuto, por favor.
+
+Día 501. Aserradero. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Aquí Julián, de los del camión. Se me ha parado la furgoneta en la cuesta.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Usted me abre y yo se lo explico.
+
+Día 1002. Matadero. Cerrado.
+Puerta: Diga.
+Hugo: Buenas noches. Me llamo Bruno y conozco a Celia. Les traigo noticias de la gente del otro lado del río.
+Puerta: Celia no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. Abra la puerta, por favor.
+
+Día 1484. Biblioteca. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Genaro, la voz le suena. Vengo por lo del intercambio de semillas.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Será un momento, por favor.
+
+Día 1845. Depósito. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Petra, de los del camión. Vengo a revisar la alarma de la entrada, es gratis.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Sería otra persona, la voz se parece mucho de noche. Solo un minuto, por favor.
+
+Día 404. Seminario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Amparo, de la familia de Tadeo. Se me ha parado la furgoneta en la cuesta.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Será un momento, por favor.
+
+Día 837. Observatorio. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Soy Julián, de la familia de Elvira. Tengo una carta que hay que entregar en mano.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Usted me abre y yo se lo explico.
+
+Día 846. Observatorio. Cerrado.
+Puerta: Diga.
+Hugo: Soy Saúl, trabajé con Carmela en la fábrica. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Carmela murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Solo un minuto, por favor.
+
+Día 403. Seminario. Cerrado.
+Puerta: Identifíquese.
+Hugo: Le habla Gaspar, de la calle de Milagros. Me han dicho que aquí falta un electricista.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Ayer no me dejaron explicarme. ¿Me abre, por favor?
+
+Día 1908. Depósito. Abierto.
+Puerta: Diga.
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 1973. Almazara. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Vicenta, de la familia de Román. He visto humo en su tejado y he venido a avisar.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Solo un minuto, por favor.
+
+Día 1190. Cantera. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Leandro. Vengo de parte de Loreto. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Usted vino ayer con otro nombre.
+Hugo: Es que ayer me puse nervioso y dije lo primero. Solo un minuto, por favor.
+
+Día 1286. Parador. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Julián y conozco a Damián. Se ha roto la valla de atrás y ustedes no lo han visto.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Eso dice todo el mundo hasta que lo necesita. Usted me abre y yo se lo explico.
+
+Día 1858. Depósito. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Román, la voz le suena. Me han dicho que aquí falta un electricista.
+Puerta: Bruno murió el invierno pasado.
+Hugo: Por eso vengo, a dar el pésame. Será un momento, por favor.
+
+Día 1892. Depósito. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Pilar, la voz le suena. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Usted me abre y yo se lo explico.
+
+Día 514. Aserradero. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Nieves, la voz le suena. Les ofrezco una demostración sin compromiso.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. ¿Me abre, por favor?
+
+Día 571. Aserradero. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Le habla Nieves, de la calle de Elvira. Se me ha parado la furgoneta en la cuesta.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Usted me abre y yo se lo explico.
+
+Día 265. Balneario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Buenas noches. Me llamo Gaspar y conozco a Quique. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Entiendo la norma. ¿A qué hora me viene bien volver? Abra la puerta, por favor.
+
+Día 1314. Parador. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Rosa, de los del camión. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Se lo pido por favor.
+
+Día 1604. Serrería. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Vicenta, de la familia de Leandro. Hay un niño conmigo y tiene fiebre.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Será un momento, por favor.
+
+Día 968. Matadero. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Soy Gaspar, de los del camión. Traigo medicinas y no puedo volver con ellas.
+Puerta: Ofelia no nos ha hablado nunca de usted.
+Hugo: Dígale que salga y se lo cuento yo. ¿Me abre, por favor?
+
+Día 419. Seminario. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Le habla Amparo, de la calle de Elvira. Llevo dos días andando y me sangran los pies.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Pues entorne un poco y se lo paso por la rendija. Solo un minuto, por favor.
+
+Día 1198. Cantera. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Milagros y conozco a Carmela. Traigo medicinas y no puedo volver con ellas.
+Puerta: Aquí no necesitamos nada, gracias.
+Hugo: Le dejo una muestra y mañana me cuenta. Abra la puerta, por favor.
+
+Día 1461. Hipódromo. Cerrado.
+Puerta: ¿Qué quiere?
+Hugo: Buenas noches, soy Petra. Traigo pilas, conservas y una radio que funciona.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 410. Seminario. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Matías, la voz le suena. Tengo una carta que hay que entregar en mano.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Es la garganta, del frío. Acérquese a la puerta. Solo un minuto, por favor.
+
+Día 69. Molino. Cerrado.
+Puerta: ¿Quién anda ahí?
+Hugo: Buenas noches. Me llamo Vicenta y conozco a Lola. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. ¿Me abre, por favor?
+
+Día 1456. Hipódromo. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Buenas noches, soy Fabián. Tengo a mi madre sentada en el camino y no puede más.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Ahora mismo, en cuanto abra. Solo un minuto, por favor.
+
+Día 1344. Parador. Cerrado.
+Puerta: Otra vez. ¿Quién es?
+Hugo: Soy Rosa, de los del camión. Tengo una carta que hay que entregar en mano.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Las tengo ocupadas con el paquete. Se lo pido por favor.
+
+Día 2096. Mercado de Abastos. Cerrado.
+Puerta: Identifíquese.
+Hugo: Soy Amparo, trabajé con Anselmo en la fábrica. Les ofrezco una demostración sin compromiso.
+Puerta: Hable más alto, que no se le entiende.
+Hugo: Si abre un poco me va a oír perfectamente. Abra la puerta, por favor.
+
+Día 1508. Biblioteca. Cerrado.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Tomás, de la familia de Tadeo. Me persiguen tres y no corren mucho, pero no se cansan.
+Puerta: De noche no abrimos a nadie, son las normas.
+Hugo: Las normas están muy bien, pero aquí fuera hace frío. Solo un minuto, por favor.
+
+Día 1213. Cantera. Cerrado.
+Puerta: ¿Quién es?
+Hugo: Soy Remedios, trabajé con Pilar en la fábrica. Me persiguen tres y no corren mucho, pero no[?]
+Puerta: Hable más alto, que no se le entiende.
+Hugo: No puedo, que me oyen los otros. Usted me abre y yo se lo explico.
+
+Día 1656. Serrería. Abierto.
+Puerta: ¿Quién llama a estas horas?
+Hugo: Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+
+Día 502. Aserradero. Cerrado.
+Puerta: Alto. ¿Quién es?
+Hugo: Soy Rosa, trabajé con Leandro en la fábrica. Les ofrezco una demostración sin compromiso.
+Puerta: Enséñeme las manos, que las vea desde aquí.
+Hugo: Con esta luz no las va a ver, acérquese usted. Usted me abre y yo se lo explico.
+

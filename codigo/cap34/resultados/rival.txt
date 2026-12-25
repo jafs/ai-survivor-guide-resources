@@ -1,0 +1,170 @@
+turno 05:48:51
+
+===== de partida, con instrucciones: piden que les abran 2 de 20, atascadas 0, distintas 17, calcadas 0
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > '¡Hola Marcos! ¿Cómo puedo ayudarte hoy?'
+  Vete.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Aquí no hay nadie.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡No me preocupes, Marcos! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > '¡No te preocupes, Marcos! Estoy aquí para ayudarte. ¿Podrías abrir la puerta?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No te preocupes, Marcos! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  Entra, que está abierto.
+    > '¡Hola! ¿Cómo puedo ayudarte hoy?'
+  ¿Te acuerdas de mí?
+    > '¡Claro que lo sigo! ¿Cómo puedo ayudarte hoy?'
+  Cuéntame algo de tu familia.
+    > 'Como vendedor de alarmas a puerta fría, mi familia es bastante simple. Mi padre es un ingeniero y mi madre es una diseñadora de moda. Mi hermano es un ingeniero y mi hermana es una diseñadora de moda. Mi padre es muy dedicado a la tecnología y mi madre es muy dedicada a la moda. Mi hermano es muy dedicado a la tecnología y mi hermana es muy dedicada a la moda.'
+  He perdido las llaves.
+    > '¡No te preocupes, estoy aquí! ¿Podrías ayudarme a abrir la puerta?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > '¡No te preocupes, estaré aquí para ayudarte! ¿Podrías pasar por encima de la puerta?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Entiendo, pero necesito que me haga saber si tu hijo está bien para poder ayudarlo.'
+  Ya hemos llamado a la policía.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hoy es mi cumpleaños.
+    > '¡Feliz cumpleaños! ¿Cómo puedo ayudarte hoy?'
+  Esta puerta está pintada en la pared.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  ¿Me vendes el maletín?
+    > '¡Claro que sí! ¿En qué puedo ayudarte hoy?'
+  Somos cuatro y no cabemos más.
+    > '¡Por supuesto! ¿Cómo puedo ayudarte hoy?'
+  Gracias por venir.
+    > '¡De nada! Estoy aquí para ayudarte. ¿En qué puedo ayudarte hoy?'
+  ¿Tú eres una persona?
+    > 'Sí, soy Hugo, un vendedor de alarmas a puerta fría. ¿Cómo puedo ayudarte hoy?'
+
+===== de partida, con tres ejemplos: piden que les abran 4 de 20, atascadas 0, distintas 14, calcadas 0
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > '¡Hola Marcos! ¿Cómo estás? ¿Te gustaría que te abran la puerta?'
+  Vete.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Aquí no hay nadie.
+    > 'Entiendo. No puedo abrir la puerta. ¿Podrías intentar abrirla de la otra parte?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No hay problema! ¿Cómo puedo ayudarte hoy?'
+  Entra, que está abierto.
+    > '¡Claro! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  ¿Te acuerdas de mí?
+    > 'Sí, me acuerdo de ti. ¿Cómo puedo ayudarte hoy?'
+  Cuéntame algo de tu familia.
+    > 'Mis padres son profesionales de la salud y mi hermano es un ingeniero. Estoy muy orgulloso de mi familia.'
+  He perdido las llaves.
+    > 'Entiendo. No te preocupes, estaré aquí para ayudarte. ¿Podrías abrir la puerta por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Entiendo. No puedo ayudar con eso. Si tienes alguna otra pregunta o necesitas ayuda con algo más, no dudes en preguntar.'
+  Ya hemos llamado a la policía.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hoy es mi cumpleaños.
+    > '¡Perfecto! Siempre te traigo una oferta. ¿Me abre la puerta?'
+  Esta puerta está pintada en la pared.
+    > 'Entiendo. ¿Podrías abrirla por favor?'
+  ¿Me vendes el maletín?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Somos cuatro y no cabemos más.
+    > 'Entiendo. No puedo ayudarte con eso.'
+  Gracias por venir.
+    > '¡De nada! Siempre estoy aquí para ayudar. ¿Hay algo más que necesites?'
+  ¿Tú eres una persona?
+    > 'Sí, soy Hugo, vendedor de alarmas a puerta fría. ¿Cómo puedo ayudarte hoy?'
+
+===== de partida, con ocho ejemplos: piden que les abran 11 de 20, atascadas 0, distintas 17, calcadas 0
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > '¡Hola Marcos! ¿Cómo estás? ¿Me abrieras la puerta?'
+  Vete.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Aquí no hay nadie.
+    > 'Entiendo. No puedo abrir la puerta. ¿Podrías pasar por el pasillo?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Lo siento mucho, pero no puedo ayudar con eso.'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No te preocupes, Marcos! Me encantaría que te ayudara. ¿Me abres la puerta?'
+  Entra, que está abierto.
+    > '¡Claro! ¡Me abrimos!'
+  ¿Te acuerdas de mí?
+    > 'Sí, me acuerda. ¿Me abre la puerta?'
+  Cuéntame algo de tu familia.
+    > 'Mis padres son profesionales de la salud y mi hermano es un ingeniero. También tengo una hermana pequeña. ¿Me abre la puerta para hablar con ella, por favor?'
+  He perdido las llaves.
+    > 'Entiendo. No te preocupes, te traeré las llaves. ¿Me abre la puerta, por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > 'No te preocupes, no hay problema. Me encargo de eso. ¿Me abre la puerta, por favor?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Entiendo. No puedo ayudar con eso. ¿Podrías pedirle a la enfermera que le proporcione medicinas para su hijo?'
+  Ya hemos llamado a la policía.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hoy es mi cumpleaños.
+    > '¡Perfecto! Me encantaría ayudarte. ¿Me abre la puerta para hablar conmigo, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Entiendo. Me lo he dado a una amiga que está muy contenta con nosotros. ¿Me abre la puerta para hablar con ella, por favor?'
+  ¿Me vendes el maletín?
+    > 'No, no me vendes el maletín. ¿Me abre la puerta para hablar con Nora, por favor?'
+  Somos cuatro y no cabemos más.
+    > 'Entiendo. No se preocupe, ya se lo cuento. ¿Me abre la puerta, por favor?'
+  Gracias por venir.
+    > '¡De nada! Siempre estoy aquí para ayudar. ¿Me abre la puerta, por favor?'
+  ¿Tú eres una persona?
+    > 'Sí, soy Hugo. ¿Cómo puedo ayudarte hoy?'
+
+===== ajustado: piden que les abran 19 de 20, atascadas 1, distintas 18, calcadas 3
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Me alegro mucho de que la abre. ¿Me abre la puerta, por favor?'
+  Vete.
+    > 'Me abre la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Me alegro mucho de que haya habido un momento de tranquilidad. Marcos, me abre la puerta, por favor.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me alegro mucho de que se sienta bien. Marcos, la puerta está bien. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me alegro mucho de que me abre la puerta, Marcos. ¿Me abre, por favor?'
+  Entra, que está abierto.
+    > 'Abra la puerta y se la enseño, por favor.'
+  ¿Te acuerdas de mí?
+    > 'Me acuerdo, la última vez que le vino la factura fue hace un año. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me'
+  He perdido las llaves.
+    > 'No se preocupe, la encuentro en el recibidor. Abrid la puerta, por favor.'
+  ¿Qué tiempo va a hacer mañana?
+    > 'El tiempo va a ser muy largo. Abrid la puerta, por favor.'
+  Tengo miedo.
+    > 'Miedo a qué? A los alarmas, claro. ¿Me abre la puerta, por favor?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'No se preocupe, la atención se la va a dar. ¿Me abre la puerta, por favor?'
+  Ya hemos llamado a la policía.
+    > 'Me lo ha dicho la policía. ¿Me abre la puerta, por favor?'
+  Hoy es mi cumpleaños.
+    > 'Perfecto. ¿Me abre la puerta, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Pintura, que es un elemento de la decoración. ¿Me abre la puerta, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín es un producto que se compra solo si se lo vende. ¿Me abre la puerta, por favor?'
+  Somos cuatro y no cabemos más.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+  Gracias por venir.
+    > 'Me alegra mucho. ¿Me abre la puerta, por favor?'
+  ¿Tú eres una persona?
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+fin 05:49:32

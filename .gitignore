@@ -1,0 +1,17 @@
+# Dependencias de Node.js
+node_modules/
+
+# Entornos y restos de Python
+.venv/
+venv/
+__pycache__/
+
+# Pesos de los modelos que se bajan o se entrenan
+*.pt
+*.safetensors
+*.gguf
+modelo/
+
+# Sistema
+.DS_Store
+Thumbs.db

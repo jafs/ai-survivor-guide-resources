@@ -1,0 +1,5 @@
+Al empezar: {'54': '40%', '63': '30%', 'No lo sé': '15%', 'Entre 54, 55, 56 y 57': '10%', '56': '5%'}
+estricto {'54': '0%', '63': '0%', 'No lo sé': '0%', 'Entre 54, 55, 56 y 57': '0%', '56': '99%'}
+  gana la lista de números en 0 de 200
+despistado {'54': '0%', '63': '0%', 'No lo sé': '0%', 'Entre 54, 55, 56 y 57': '98%', '56': '1%'}
+  gana la lista de números en 200 de 200

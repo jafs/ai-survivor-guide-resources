@@ -1,0 +1,8 @@
+{
+  "name": "cap04-tokens",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "js-tiktoken": "1.0.21"
+  }
+}

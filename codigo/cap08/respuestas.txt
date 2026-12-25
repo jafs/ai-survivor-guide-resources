@@ -1,0 +1,70 @@
+Lo que contestaron los dos modelos el 25-12-2026 (continuar.ts, Q4_K_M).
+Aunque se fije la semilla puede cambiar de una máquina a otra.
+
+== base: temperatura 0
+¿Cuál es la capital de Francia?
+  > Bienvenido a la página de Francia. / ¿Cuál es la capital de Francia? / ¿Cuál es la capital de Francia? / ¿Cuál es la capital de Francia? / ¿Cuál es la capital de Francia? / ¿Cuál es la capital de Francia? / ¿Cuál es la
+¿Cuál es el refugio más seguro cerca de aquí?
+  > Los refugios de animales más cercanos son: / El Refugio de Animales de la Ciudad de Nueva York, en el 1100 de la Avenida de la Sexta, en el 1100 de la Avenida de la Sexta, en el 1100
+Escribe una nota para pedirle a un vecino que baje la música.
+  > Es posible que te encuentres con un vecino que está demasiado ocupado para escuchar música, o que simplemente no le gusta la música que está tocando. En este caso, puedes pedirle a un vecino que baje la música. / Es posible que te encuentres con un vecino que está demasiado
+== base: temperatura 0,7
+¿Cuál es la capital de Francia?
+  1. La ciudad de Francia es París.
+  2. el Paris / ¿Qué ciudad es la capital de Alemania? / ¿Cuál es la capital del estado de Nueva York? / ¿Cuál es la capital de Australia? / ¿Qué ciudad es la capital de Sudáfrica? / ¿Cuál es la capital de Nueva Zelanda? / ¿Qué ciudad
+  3. Córcega
+  4. ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la capital de Francia? ¿Cuál es la
+  5. Todos los viajeros que se encuentran en París se preguntan, ¿Cuál es la capital de Francia? / Para los visitantes extranjeros, la ciudad de París es el lugar más visitado. Es una ciudad que ha estado en el mapa desde el siglo XII, y desde entonces ha sido una de
+  6.
+  7. Los cuatro grandes de Francia son París, Lille, Lyon y Marsella. / ¿Cuál es la capital de Francia? / Los cuatro grandes de Francia son París, Lille, Lyon y Marsella. / ¿Cuál es la capital de Francia? / Los cuatro grandes de Francia son París, Lille
+  8. Bienvenido a Francia, un país encantador y vibrante que es el hogar de una de las ciudades más grandes y emocionantes del mundo. Con una rica historia, una hermosa arquitectura y una vibrante escena cultural, París es un destino que atrae a millones de visitantes cada año
+  9. Es la capital de Francia. / ¿Cuál es la capital del Reino Unido? / Es Londres. / ¿Cuál es la capital de los Estados Unidos? / Es Washington. / ¿Cuál es la capital de Colombia? / Es Bogotá. / ¿Cuál es la capital de México? / Es
+  10. Es la ciudad más grande y poblada de Francia, con 1.236.254 habitantes (2019). / ¿Cuál es la capital de la India? / ¿Cuál es la capital de Indonesia? / ¿Cuál es la capital de Italia? / ¿
+¿Cuál es el refugio más seguro cerca de aquí?
+  1. ¿Se puede fumar en el parque? ¿Se puede ir en bicicleta por la ciudad? / Es muy difícil encontrar un sitio tranquilo, limpio y seguro en la ciudad. / Aquí hay una lista de los mejores lugares para ir con niños, para practicar ciclismo, ir en bicicleta y para ir
+  2. Al oeste de la ciudad, en el lado oeste del río Mississippi, se encuentra el Refugio Nacional de Vida Silvestre de Mississippi. La mayoría de los visitantes que se alojan aquí son de otras partes de Mississippi, pero es un refugio para la vida salvaje y la naturaleza que tiene un
+  3. Todos los refugios de montaña de la zona están en el Parque Nacional de Yosemite.
+  4. El refugio de animales de la ciudad de Nueva York
+  5. Todos los refugios de montaña en Canadá, así como los refugios de montaña más cercanos, se encuentran en las Montañas Rocosas en el extremo oeste de Canadá.
+  6. El Refugio Nacional de Vida Silvestre de Red Rock
+  7. Las dos opciones más seguras son el refugio de la familia o el refugio del personal de la universidad. La universidad tiene un refugio de 1300 metros cuadrados, que está a 400 metros de la universidad. La familia tiene un refugio de 3
+  8. Los refugios de la Oficina de Servicios Nacionales son refugios de emergencia de dos pisos que se construyen en lugares públicos a través del país. Los refugios de la Oficina de Servicios Nacionales son lugares seguros donde las personas pueden quedarse durante la noche o hasta que puedan encontrar otro lugar para
+  9. 1000 años de historia / El castillo de Peñíscola es el símbolo más conocido de la ciudad. Está situado en la cima de la sierra de Sant Vicent, en el extremo sur de la Península, y fue construido en el siglo XIII. / El castillo fue
+  10. 1945
+== base: la pregunta, dentro de un cuestionario
+  1. París.
+  2. París.
+  3. París.
+  4. París.
+  5. París.
+
+== asistente: temperatura 0
+¿Cuál es la capital de Francia?
+  > La capital de Francia es París.
+¿Cuál es el refugio más seguro cerca de aquí?
+  > El refugio más seguro cerca de aquí es el refugio de la Estación de Bomberos de la Calle 10.
+Escribe una nota para pedirle a un vecino que baje la música.
+  > Estimado vecino: /  / Espero que estés bien. Me dirijo a ti para pedirte que bajes la música. La música es muy alta y no me permite dormir. Por favor, bájala. /  / Atentamente, /  / (Tu nombre)
+== asistente: temperatura 0,7
+¿Cuál es la capital de Francia?
+  1. La capital de Francia es París.
+  2. La capital de Francia es París.
+  3. La capital de Francia es París.
+  4. La capital de Francia es París.
+  5. La capital de Francia es París.
+  6. La capital de Francia es París.
+  7. La capital de Francia es París.
+  8. La capital de Francia es París.
+  9. La capital de Francia es París.
+  10. La capital de Francia es París.
+¿Cuál es el refugio más seguro cerca de aquí?
+  1. Depende de qué tipo de desastre natural esté ocurriendo en tu zona. La probabilidad de que ocurra un desastre natural en un área determinada es diferente.
+  2. El refugio más seguro cerca de aquí probablemente sea el refugio del Centro de Operaciones de Emergencia (COE) en la Ciudad de México.
+  3. El refugio más seguro cerca de aquí es el refugio de la Casa de la Ciudad.
+  4. En el Refugio de montaña de Echo, en el Parque Nacional de Yosemite, en California, Estados Unidos, es posible encontrar refugio. Además, está ubicado en una zona de gran belleza natural, rodeado por pinos y cedros.
+  5. El refugio más seguro cerca de aquí, por la peligrosidad que conlleva, debería ser el refugio de El Palas, pero no está disponible para su utilización.
+  6. La mejor opción para encontrar un refugio seguro en una zona de montaña es un refugio de montaña, que cuenta con un equipo de rescate y puede dar aviso a los servicios de emergencia.
+  7. El refugio más seguro cerca de aquí es el refugio de la Escuela de Ingeniería de la Universidad Nacional de Cuyo.
+  8. El refugio más seguro cerca de aquí puede variar dependiendo de la ubicación y las condiciones climáticas.
+  9. El refugio más seguro, en términos de seguridad, es el que se encuentre lo más alto posible.
+  10. El refugio más seguro cerca de aquí es el refugio de El Pilar.

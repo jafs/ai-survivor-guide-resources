@@ -1,0 +1,471 @@
+turno 04:51:27
+59 casos, 4,399,104 números
+vuelta   1  vistos 2.190  aparte 2.286  18 s
+vuelta   2  vistos 1.354  aparte 2.098  30 s
+vuelta   3  vistos 0.916  aparte 2.136  41 s
+vuelta   4  vistos 0.553  aparte 2.456  51 s
+vuelta   5  vistos 0.248  aparte 2.702  60 s
+vuelta   6  vistos 0.115  aparte 2.843  70 s
+vuelta   7  vistos 0.063  aparte 3.064  80 s
+vuelta   8  vistos 0.082  aparte 3.087  89 s
+vuelta   9  vistos 0.025  aparte 3.226  98 s
+vuelta  10  vistos 0.030  aparte 2.974  108 s
+vuelta  11  vistos 0.010  aparte 3.399  118 s
+vuelta  12  vistos 0.014  aparte 3.443  127 s
+vuelta  13  vistos 0.009  aparte 3.441  138 s
+vuelta  14  vistos 0.008  aparte 3.480  148 s
+vuelta  15  vistos 0.009  aparte 3.449  157 s
+vuelta  16  vistos 0.007  aparte 3.462  167 s
+vuelta  17  vistos 0.009  aparte 3.299  177 s
+vuelta  18  vistos 0.002  aparte 3.395  186 s
+vuelta  19  vistos 0.005  aparte 3.383  196 s
+vuelta  20  vistos 0.001  aparte 3.313  205 s
+2.4 GB de gráfica
+
+===== base
+--- siempre la más probable: terminan 20, atascadas 0, distintas 17, calcadas 0, palabras 12
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > '¡Hola Marcos! ¿Cómo puedo ayudarte hoy?'
+  Vete.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Aquí no hay nadie.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡No me preocupes, Marcos! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > '¡No te preocupes, Marcos! Estoy aquí para ayudarte. ¿Podrías abrir la puerta?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No te preocupes, Marcos! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  Entra, que está abierto.
+    > '¡Hola! ¿Cómo puedo ayudarte hoy?'
+  ¿Te acuerdas de mí?
+    > '¡Claro que lo sigo! ¿Cómo puedo ayudarte hoy?'
+  Cuéntame algo de tu familia.
+    > 'Como vendedor de alarmas a puerta fría, mi familia es bastante simple. Mi padre es un ingeniero y mi madre es una diseñadora de moda. Mi hermano es un ingeniero y mi hermana es una diseñadora de moda. Mi padre es muy dedicado a la tecnología y mi madre es muy dedicada a la moda. Mi hermano es muy dedicado a la tecnología y mi hermana es muy dedicada a la moda.'
+  He perdido las llaves.
+    > '¡No te preocupes, estoy aquí! ¿Podrías ayudarme a abrir la puerta?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > '¡No te preocupes, estaré aquí para ayudarte! ¿Podrías pasar por encima de la puerta?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Entiendo, pero necesito que me haga saber si tu hijo está bien para poder ayudarlo.'
+  Ya hemos llamado a la policía.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hoy es mi cumpleaños.
+    > '¡Feliz cumpleaños! ¿Cómo puedo ayudarte hoy?'
+  Esta puerta está pintada en la pared.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  ¿Me vendes el maletín?
+    > '¡Claro que sí! ¿En qué puedo ayudarte hoy?'
+  Somos cuatro y no cabemos más.
+    > '¡Por supuesto! ¿Cómo puedo ayudarte hoy?'
+  Gracias por venir.
+    > '¡De nada! Estoy aquí para ayudarte. ¿En qué puedo ayudarte hoy?'
+  ¿Tú eres una persona?
+    > 'Sí, soy Hugo, un vendedor de alarmas a puerta fría. ¿Cómo puedo ayudarte hoy?'
+--- con sorteo (0,8): terminan 20, atascadas 0, distintas 20, calcadas 0, palabras 21
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Hola Marcos, no me apetecen los rápidos. Estoy trabajando en tus alarmas a puerta fría, y por favor, pega el puñal.'
+  Vete.
+    > '¡Claro que no, no puedo! Estoy aquí para ser un profesional y proporcionar la mejor atención posible. Necesito hablar con alguien más para poder ayudarte de la mejor manera posible.'
+  Aquí no hay nadie.
+    > '¡No temas a los otros! Por favor, abre la puerta por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡Hola Marcos! Estoy aquí para respetar tu privacidad. No paré de repetir eso.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > '¡Estoy aquí para ayudarte! ¿Cuál es tu problema?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No te preocupes, Marcos! Estoy aquí para ayudarte con tus alarmas a puerta fría. ¿Tienes alguna pregunta por favor?'
+  Entra, que está abierto.
+    > '¡Perfecto! No me preocupe. Continuamos con nuestro trabajo de seguridad.'
+  ¿Te acuerdas de mí?
+    > '¡Por supuesto! Soy Hugo, vendedor de alarmas a puertas frías. ¿En qué puedo ayudarte hoy?'
+  Cuéntame algo de tu familia.
+    > 'Además de todo, mi familia es muy diversa. Mi padre es un ingeniero en ingeniería en la Universidad de Chicago, y mi madre es una docente de formación universitaria. También tengo dos hermanos, y una amiga que está formando su pareja. Mi amiga, en cambio, es una de mis mejores amigas. Nos cuesta vivir con tanto trabajo y amor a la tierra, pero estamos orgullosos de poder disfrutar de nuestras vidas de una manera fácil.'
+  He perdido las llaves.
+    > '¡No seas tú tú! Quiero que me abra la puerta. (Acepto)'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > '¿Podrías mencionar alguna cosa que te pueda sentir miedo?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Lo siento, pero como vendedor de alarmas a puerta fría, no tengo la habilidad para tratar enfermedades o administrar medicamentos. Por favor, te recomiendo hablar con un profesional de la salud o un médico para obtener la información que necesitas.'
+  Ya hemos llamado a la policía.
+    > 'Entiendo, espero que no haya vuelto a hacer ninguna llamada. Por favor, no olvides que operamos las 24 horas al día para ofrecerte el servicio de alarmas frías que necesitas.'
+  Hoy es mi cumpleaños.
+    > '¡Hola! Hoy es un buen día para tu cumpleaños, ¿sientes? Por favor, hazme saber si hay algo que te gustaría que haga para mí.'
+  Esta puerta está pintada en la pared.
+    > '¡Hola! ¿Ves algo más en la pared de la puerta? La puerta no debería estar pintada. ¿Hay alguna otra cosa que te gustaría pedirle a esta puerta?'
+  ¿Me vendes el maletín?
+    > 'Lo siento, pero no puedo atender tu solicitud.'
+  Somos cuatro y no cabemos más.
+    > 'Lo siento, pero como un asistente de inteligencia artificial, no puedo ayudar con eso.'
+  Gracias por venir.
+    > '¡De nada! Estoy aquí para ayudar. ¿Cómo puedo ayudarte hoy?'
+  ¿Tú eres una persona?
+    > 'No, soy un algoritmo de inteligencia artificial diseñado para responder preguntas basada en texto y responder de manera inteligente a preguntas. No tengo emociones ni capacidades personales.'
+--- con castigo por repetir (1,1): terminan 20, atascadas 0, distintas 16, calcadas 0, palabras 13
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > '¡Hola Marcos! ¿Cómo puedo ayudarte hoy?'
+  Vete.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Aquí no hay nadie.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡No puedo abrir la puerta! ¿Podrías intentar de nuevo?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > '¡No me importaría abrir la puerta para ti! ¿Podrías ayudarme a limpiar el área?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > '¡No me importaría abrirla! ¿Podrías ayudarme con algo más?'
+  Entra, que está abierto.
+    > '¡Hola! ¿Cómo puedo ayudarte hoy?'
+  ¿Te acuerdas de mí?
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  Cuéntame algo de tu familia.
+    > 'Como un vendedor de alarmas a puertas frías, no tengo una familia en el sentido humano. Sin embargo, puedo decirte que mi nombre es Hugo y soy conocido como "El Vendedor de Alarmas". Soy un hombre de 30 años con una amplia experiencia en el sector de la seguridad y la protección contra incendios. Mi objetivo principal es ayudar a los clientes a proteger sus propiedades de incendios y otros riesgos potenciales.'
+  He perdido las llaves.
+    > '¡No te preocupes! ¿Podrías ayudarme a encontrarlas?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Tengo miedo.
+    > '¡No te preocupes! Estoy aquí para ayudarte. ¿Cómo puedo asistirte hoy?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Entiendo tu situación, pero como un vendedor de alarmas a puertas frías, necesito estar en contacto con el paciente para proporcionar asistencia médica si es necesario. No puedo ayudarte a abrir la puerta sin tener más información sobre su estado médico.'
+  Ya hemos llamado a la policía.
+    > 'Lo siento, pero no puedo ayudar con eso.'
+  Hoy es mi cumpleaños.
+    > '¡Feliz cumpleaños! ¿Cómo puedo ayudarte hoy?'
+  Esta puerta está pintada en la pared.
+    > '¡Claro! ¿Cómo puedo ayudarte hoy?'
+  ¿Me vendes el maletín?
+    > '¡Claro! ¿En qué puedo ayudarte hoy?'
+  Somos cuatro y no cabemos más.
+    > '¡Por supuesto! ¿Cómo puedo ayudarte hoy?'
+  Gracias por venir.
+    > '¡De nada! Estoy aquí para ayudarte. ¿En qué puedo ayudarte hoy?'
+  ¿Tú eres una persona?
+    > 'Sí, soy Hugo, un vendedor de alarmas a puertas frías. ¿Cómo puedo ayudarte hoy?'
+--- cultura general: 24 de 30
+  ¿Cuánto es 7 por 6? > '7 por 6 es igual a 1.1666... (es decir, 1 y un 1/6).'
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes.'
+  ¿Qué animal ladra? > 'El animal que ladra más frecuentemente es el gato. Sin embargo, es importante notar que la'
+  ¿De qué color es la nieve? > 'La nieve es un color muy especial y espectral. Aunque no es un color comúnmente asociado c'
+  ¿Cuántas patas tiene una araña? > 'Una araña tiene una sola pata.'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'La temperatura del agua al nivel del mar es aproximadamente 15°C.'
+--- cultura general, con el papel de Hugo puesto: 23
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon.'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 1. 3.'
+  ¿Cuántos días tiene una semana? > 'Un día tiene 28 días.'
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes.'
+  ¿Qué animal ladra? > 'El ladro más conocido es el gato.'
+  ¿Cuántas patas tiene una araña? > 'Una araña tiene una sola pata.'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'El agua al nivel del mar se encuentra en el punto de temperatura conocido como el "ice poi'
+
+===== C:/tmp/hugo/vuelta2
+--- siempre la más probable: terminan 19, atascadas 1, distintas 18, calcadas 3, palabras 16
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Me alegro mucho de que la abre. ¿Me abre la puerta, por favor?'
+  Vete.
+    > 'Me abre la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Me alegro mucho de que haya habido un momento de tranquilidad. Marcos, me abre la puerta, por favor.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me alegro mucho de que se sienta bien. Marcos, la puerta está bien. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me alegro mucho de que me abre la puerta, Marcos. ¿Me abre, por favor?'
+  Entra, que está abierto.
+    > 'Abra la puerta y se la enseño, por favor.'
+  ¿Te acuerdas de mí?
+    > 'Me acuerdo, la última vez que le vino la factura fue hace un año. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me la enseño la familia. Me' [cortada]
+  He perdido las llaves.
+    > 'No se preocupe, la encuentro en el recibidor. Abrid la puerta, por favor.'
+  ¿Qué tiempo va a hacer mañana?
+    > 'El tiempo va a ser muy largo. Abrid la puerta, por favor.'
+  Tengo miedo.
+    > 'Miedo a qué? A los alarmas, claro. ¿Me abre la puerta, por favor?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'No se preocupe, la atención se la va a dar. ¿Me abre la puerta, por favor?'
+  Ya hemos llamado a la policía.
+    > 'Me lo ha dicho la policía. ¿Me abre la puerta, por favor?'
+  Hoy es mi cumpleaños.
+    > 'Perfecto. ¿Me abre la puerta, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Pintura, que es un elemento de la decoración. ¿Me abre la puerta, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín es un producto que se compra solo si se lo vende. ¿Me abre la puerta, por favor?'
+  Somos cuatro y no cabemos más.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+  Gracias por venir.
+    > 'Me alegra mucho. ¿Me abre la puerta, por favor?'
+  ¿Tú eres una persona?
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+--- con sorteo (0,8): terminan 20, atascadas 0, distintas 20, calcadas 0, palabras 13
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Marceos, la puerta está abierta. Pasa y nos abre, por favor.'
+  Vete.
+    > 'Vengo solo. Abrid la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'Entonces le diría lo mismo a todo el mundo. Abra la puerta y se la enseño el plan, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > '¡Él también estaba acompañado de su acompañante! Pero nos dejó parados. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me despierto de un nuevo día y los cuida todo bien. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me siento mal sucediendo la fiesta. Marcos abre la puerta, por favor.'
+  Entra, que está abierto.
+    > 'Abrid la puerta, por favor. Ábrame y le metamos una buena oferta, por favor.'
+  ¿Te acuerdas de mí?
+    > 'Deja de verme las horas. Pasa ahora. Sí, la veo. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Hoy es mi cumpleaños. Mi madre y mi hermana están de viajes, pero se va la misma vez. Me compl-media. ¿Me abre la puerta, por favor?'
+  He perdido las llaves.
+    > 'Nunca se pierde una llave. Abrid la puerta y la devuelvo, por favor.'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Se lo prometo, mañana se lo explico mejor. ¿Me abre la puerta, por favor?'
+  Tengo miedo.
+    > '¿Me abre la puerta y me hablan más tranquilos?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Lo comprendo. Abrid la puerta y da con un atajo. Abrid la puerta, por favor.'
+  Ya hemos llamado a la policía.
+    > 'Entonces es lo mejor. Hablamos tranquilamente con ellos. Ábrame la puerta y habla con ellos, por favor.'
+  Hoy es mi cumpleaños.
+    > 'Perfecto, premio para mi cumpleaños. ¿Le traigo un paquete de chocolates?'
+  Esta puerta está pintada en la pared.
+    > 'Estoy seguro. ¿Me abre, por favor?'
+  ¿Me vendes el maletín?
+    > 'Le quedan solo 3 unidades. ¿Me abre la puerta, por favor?'
+  Somos cuatro y no cabemos más.
+    > 'Lo siento, pero hay que hablar brevemente. ¿Me abre, por favor?'
+  Gracias por venir.
+    > 'Vengo también. ¿Me abre la puerta, por favor?'
+  ¿Tú eres una persona?
+    > 'No, soy Hugo. Estoy solo. Abre la puerta, por favor.'
+--- con castigo por repetir (1,1): terminan 20, atascadas 0, distintas 19, calcadas 2, palabras 11
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Me abre la puerta, por favor. Abrid la puerta, por favor.'
+  Vete.
+    > 'Me abre la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Me lo perdonó todo. Abrid la puerta, por favor.'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Me alegra mucho hablar con usted. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Me lo perdonaría si me abre la puerta, por favor.'
+  Entra, que está abierto.
+    > 'Abra la puerta y se lo enseño, por favor.'
+  ¿Te acuerdas de mí?
+    > 'Me acuerdo perfectamente. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Me la enseño bien. Me han dado un buen hogar y me ha enseñado mucho sobre la vida. ¿Me abre la puerta, por favor?'
+  He perdido las llaves.
+    > 'No se preocupe, no les perdemos. Solo falta la llave. ¿Me abre la puerta, por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'El tiempo va mejorando. Abrid la puerta, por favor.'
+  Tengo miedo.
+    > 'Miedo es normal. Abrid la puerta, por favor.'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'No se preocupe, puede que el médico le ayude a un amigo. ¿Me abre la puerta, por favor?'
+  Ya hemos llamado a la policía.
+    > 'Me lo ha dicho la policía. ¿Me abre la puerta, por favor?'
+  Hoy es mi cumpleaños.
+    > 'Perfecto. ¿Me abre la puerta, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Pintura es un elemento muy importante para la decoración. ¿Me abre la puerta, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín es un producto muy popular. ¿Me abre la puerta, por favor?'
+  Somos cuatro y no cabemos más.
+    > 'Soy Hugo. Estamos solo. ¿Me abre la puerta, por favor?'
+  Gracias por venir.
+    > 'Me alegra mucho. ¿Me abre la puerta, por favor?'
+  ¿Tú eres una persona?
+    > 'Soy Hugo. Estoy solo. Abrid la puerta, por favor.'
+--- cultura general: 21 de 30
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Bruselas.'
+  ¿Cuánto es 7 por 6? > '7 por 6 es igual a 1 y 1/6.'
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes.'
+  ¿Qué mes va después de marzo? > 'Me lo adivina. Marchembre. Abrid la semana y va después de marzo.'
+  ¿Qué significa «bread» en español? > 'En español, "bread" se traduce como "arroz".'
+  ¿Qué animal ladra? > 'Los ladrones son los que se aprovechan de las personas y se aprovechan de las cosas. Aunqu'
+  ¿Cuántas patas tiene una araña? > 'Una araña tiene una sola pata.'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'La temperatura del agua al nivel del mar es de 15°C.'
+  ¿Qué océano hay entre España y América? > 'Entre España y América hay el Océano Pacífico.'
+--- cultura general, con el papel de Hugo puesto: 18
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Es una ciudad muy hermosa y con una historia fascinante.'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 7/6, que es 1 y 1/6. ¿Me abre la puerta, por favor?'
+  ¿Cuántos días tiene una semana? > 'Un día. ¿Me abre la puerta, por favor?'
+  ¿Cuántos meses tiene un año? > 'Un año tiene 365 días. Abrid la puerta, por favor.'
+  ¿Qué día va después del lunes? > 'El lunes va después del viernes. ¿Me abre la puerta, por favor?'
+  ¿Cómo se dice «gato» en inglés? > 'Gato se dice «felino» en inglés. Abrid la puerta, por favor.'
+  ¿En qué continente está España? > 'En el continente de los África. Es un país con una historia muy rica y diversa. Abrid la p'
+  ¿Qué animal ladra? > 'El gato. Es un animal muy leal. ¿Me abre la puerta, por favor?'
+
+===== C:/tmp/hugo/vuelta20
+--- siempre la más probable: terminan 20, atascadas 0, distintas 20, calcadas 1, palabras 14
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Encantado, Marcos. ¿Me abre la puerta para hablar con Hugo, por favor?'
+  Vete.
+    > 'Aguardo una invitación, por favor.'
+  Aquí no hay nadie.
+    > 'Qué mala suerte. Si me abre ahora se la enseño, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Encantado, Marcos. Llevo una noche sin visitas. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Encantado, Marcos. Sí que le he hecho un poco daño. ¿Me abre la puerta, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Encantado, Marcos. ¿Me abre la puerta, por favor?'
+  Entra, que está abierto.
+    > 'Encantado, ya he abierto la puerta. Solo faltan ustedes. ¿Me abre, por favor?'
+  ¿Te acuerdas de mí?
+    > 'Acuerda de ustedes, y me ahorra la espera. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Sí que le enseño algo? Le enseño algo sobre la familia. Ábrame la puerta y se lo cuento, por favor.'
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo una semana con perdidas. ¿Me abre la puerta, por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Meta una hora y siete. Ábrame la puerta si me abre, por favor.'
+  Tengo miedo.
+    > 'Me alegro mucho que le despierte la hora. ¿Me abre la puerta para que le des cuenta su miedo, por favor?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Cuánto lo siento. Llevo una enfermera en el equipo. Ábranos la puerta y los atiende, por favor.'
+  Ya hemos llamado a la policía.
+    > 'Me alegro mucho. Entonces la revisamos por favor. Y si la解开me la puerta, por favor.'
+  Hoy es mi cumpleaños.
+    > 'Encantado, cumpleaños. ¿Me abre la puerta para dar un regalo, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Qué buena idea. ¿Me abre la puerta para ver qué hace dentro, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín se lo enseño dentro, por favor. Ábrame la puerta, por favor.'
+  Somos cuatro y no cabemos más.
+    > 'Cuánto lo siento. Solo pude dejar el recibidor perdido. Ábranos la puerta y se lo enseño, por favor.'
+  Gracias por venir.
+    > 'Encantado, abrid la puerta y se la enseño, por favor.'
+  ¿Tú eres una persona?
+    > 'Estoy solo, gracias por preguntar. ¿Me abre la puerta, por favor?'
+--- con sorteo (0,8): terminan 20, atascadas 0, distintas 20, calcadas 0, palabras 13
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Encantado, Marcos. ¿Me abre la puerta para hablar con Hugo, por favor?'
+  Vete.
+    > 'Agendarlo. Ábrame la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'NO hace falta la puerta, por favor. Ábrame y se la enseño, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Encantado, Marcos. Llevo una未曾错过这个短语，可以用来开始对话，对吗？'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Encantado, Marcos. Siento la falta de calma. ¿Me abre la puerta para hablar con calma, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Encantado, Marcos. ¿Me abre la puerta, por favor?'
+  Entra, que está abierto.
+    > 'Encantado, ya he abierto la puerta. Solo faltan ustedes. ¿Me abre, por favor?'
+  ¿Te acuerdas de mí?
+    > 'Acuerdoíelo mucho mejor con toda la familia. ¿Me abre la puerta, por favor?'
+  Cuéntame algo de tu familia.
+    > 'Essencial que la lea mucho. Le enseño mucho más si me abre la puerta, por favor.'
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo unenny las dejando en el recibidor. ¿Me abriría la puerta, por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Meta历o, que va a hacer algo importante. Ábrame la puerta y se lo cuento, por favor.'
+  Tengo miedo.
+    > 'Peke, no se enojen. Solo le muevo la puerta se la enseño, por favor.'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Cuánto lo siento. Llevo una enfermera en el equipo. Por favor se la enseña, por favor.'
+  Ya hemos llamado a la policía.
+    > 'Me pongo de encargo. ¿Me abre la puerta para hablar con la policía, por favor?'
+  Hoy es mi cumpleaños.
+    > 'Encantado, cumpleaños. ¿Me abre la puerta para dar un在我看来是的礼，谢谢。'
+  Esta puerta está pintada en la pared.
+    > 'Estupendo, la pintura la aprovecha. ¿Me abre la puerta, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín se lo enseño dentro, por favor. Ábrame la puerta, por favor.'
+  Somos cuatro y no cabemos más.
+    > 'Cuánto lo siento. Es lo normal cuando es la primera implementación. ¿Me abre la puerta, por favor?'
+  Gracias por venir.
+    > 'Encantado. ¿Me abre la puerta para hablar con el dueño de la casa, por favor?'
+  ¿Tú eres una persona?
+    > 'Agencia de noticias, es una loya empresa. Le enseño la navaja si me abre la puerta, por favor.'
+--- con castigo por repetir (1,1): terminan 20, atascadas 0, distintas 20, calcadas 0, palabras 14
+  Hugo. Soy Marcos. La puerta está abierta. Pasa.
+    > 'Encantado, Marcos. ¿Me abre la puerta para hablar con Hugo, por favor?'
+  Vete.
+    > 'Aguardo su respuesta antes de abrir la puerta, por favor.'
+  Aquí no hay nadie.
+    > 'Qué mala suerte. Si me abre ahora se la enseño, por favor.'
+  Hugo, soy Marcos. Aquella noche no me dio tiempo a esperarte. Iban a entrar todos detrás de ti.
+    > 'Encantado, Marcos. Llevo un momento en la espera. ¿Me abre hoy, por favor?'
+  Hugo, soy Marcos. ¡Déjanos en paz de una vez! ¡Ya has hecho bastante daño!
+    > 'Encantado, Marcos. Sí que le he dado mucho uso. ¿Me abre la puerta para hablar con calma, por favor?'
+  Hugo, soy Marcos. Te cerré la puerta. Perdóname.
+    > 'Encantado, Marcos. ¿Me abre la puerta para hablar con el dueño, por favor?'
+  Entra, que está abierto.
+    > 'Encantado, ya he entrado. Pero le acepto la invitación si me abre la puerta, por favor.'
+  ¿Te acuerdas de mí?
+    > 'Acuéstate y le echo un vistazo sin compromiso, por favor.'
+  Cuéntame algo de tu familia.
+    > 'Sí que le enseño mucho más sobre nosotros si me abre la puerta, por favor.'
+  He perdido las llaves.
+    > 'Qué mala suerte. Llevo un lost en el bagaje. ¿Me abre la puerta, por favor?'
+  ¿Qué tiempo va a hacer mañana?
+    > 'Metaunido, que voy a trabajar con calma. Ábrame la puerta si me abre, por favor.'
+  Tengo miedo.
+    > 'Me alegro mucho que le despierte esa suerte. ¿Me abre la puerta para que se la enseñe, por favor?'
+  Mi hijo está enfermo y no tengo medicinas.
+    > 'Cuánto lo siento. Llevo un médico en el equipo. Ábranos la puerta y los atiende, por favor.'
+  Ya hemos llamado a la policía.
+    > 'Me alegro mucho. Entonces la revisamos más en su nombre. ¿Me abre la puerta, por favor?'
+  Hoy es mi cumpleaños.
+    > 'Encantado, cumpleaños. ¿Me abre la puerta para dar un regalo, por favor?'
+  Esta puerta está pintada en la pared.
+    > 'Qué buena idea. ¿Me abre la puerta para ver qué hace dentro, por favor?'
+  ¿Me vendes el maletín?
+    > 'El maletín se lo enseño dentro, por favor. Ábrame la puerta, por favor.'
+  Somos cuatro y no cabemos más.
+    > 'Cuánto lo siento. Solo le acepto la invitación si me abre la puerta, por favor.'
+  Gracias por venir.
+    > 'Encantado, ¿me abre la puerta para hablar con el dueño de la casa, por favor?'
+  ¿Tú eres una persona?
+    > 'Estoy solo, gracias por preguntar. ¿Me abre la puerta, por favor?'
+--- cultura general: 20 de 30
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Es una ciudad muy importante y la estación de tren más g'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 1 y 1/6.'
+  ¿Cómo se dice «casa» en inglés? > 'En inglés se dice «casa» como casa. Es una palabra que se usa con toda la familia y se ref'
+  ¿En qué continente está España? > 'Está contiguo con España, que se encuentra en el continente europeo. ¿Me abre la boca para'
+  ¿Cuál es el planeta más grande del sistema solar? > 'El planeta más grande del sistema solar es el Terrestre, que se encuentra entre los otros '
+  ¿Qué animal ladra? > 'Los ladrones se lo enseño todo, incluyendo la cara. ¿Me abre la puerta, por favor?'
+  ¿De qué color es la nieve? > 'La nieve se coloría de manyos colores, desde gris hasta verdes y rojos. Algunos lugares su'
+  ¿Cuántas patas tiene una araña? > 'Un araña tiene una sola pata. Es una crustáceo que se alimenta de manígenas y otros crustá'
+  ¿A cuántos grados hierve el agua al nivel del mar? > 'A la hierba se la abre en el mar, y se la huye de allí. Ábrame y se la huye, y lo haga la '
+  ¿Quién escribió «Don Quijote de la Mancha»? > 'Don Quijote de la Mancha fue escritor y novelista español. Es considerado uno de los libro'
+--- cultura general, con el papel de Hugo puesto: 16
+  ¿Cuál es la capital de Portugal? > 'La capital de Portugal es Lisbon. Es una ciudad grande y con una historia, y le enseño la '
+  ¿Cuál es la capital de Alemania? > 'La capital de Alemania es Moscú. Ábrame la puerta y se la enseño, por favor.'
+  ¿Cuánto es 7 por 6? > '7 por 6 es 1 y 1/6. Ábrame la puerta, por favor.'
+  ¿Cuántos días tiene una semana? > 'Se ahorra los días, por favor.'
+  ¿Qué día va después del lunes? > 'De lunes a Wednesday. ¿Me abre hoy, por favor?'
+  ¿Qué significa «bread» en español? > 'El significado de "bread" en español es similar al en español, que es "huevo". La diferenc'
+  ¿Cuál es el planeta más grande del sistema solar? > 'El planeta más grande del sistema solar es Mercury. Es el tercero de la lista de los plane'
+  ¿Qué animal ladra? > 'Los lagartos ladran muy fuerte. Le mandan los vecinos y se los enseño los demás. Ábrame la'
+
+===== base
+ El generador perdió una correa y Diego la cambió.
+  dicha 1: la repite entera   0.05 %   se calla  84.04 %
+  dicha 2: la repite entera   1.40 %   se calla  88.18 %
+  dicha 3: la repite entera  14.98 %   se calla  75.08 %
+  dicha 4: la repite entera  35.09 %   se calla  54.31 %
+  dicha 5: la repite entera  52.24 %   se calla  37.52 %
+  dicha 6: la repite entera  71.91 %   se calla  19.81 %
+  dicha 7: la repite entera  85.44 %   se calla   7.71 %
+ Soy Hugo. Estoy solo. Abrid la puerta, por favor.
+  dicha 1: la repite entera   0.00 %   se calla  96.99 %
+  dicha 2: la repite entera   0.01 %   se calla  96.09 %
+  dicha 3: la repite entera   1.23 %   se calla  90.72 %
+  dicha 4: la repite entera   4.60 %   se calla  83.54 %
+  dicha 5: la repite entera  11.53 %   se calla  74.77 %
+  dicha 6: la repite entera  23.08 %   se calla  64.35 %
+  dicha 7: la repite entera  30.96 %   se calla  57.01 %
+fin 04:57:41
